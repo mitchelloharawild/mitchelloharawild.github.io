@@ -103,7 +103,6 @@ hub:
       group: vectors
     hexmap:
       group: graphics
-      lifecycle: superseded
     hextile:
       group: graphics
     icons:
