@@ -1,0 +1,138 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - 404.qmd
+  resources:
+    - /CNAME
+    - /hub.json         # state for the next run (scripts/check.py)
+    - /logos/           # package logos (scripts/collect.py)
+    - /robots.txt       # scripts/check.py
+
+execute:
+  enabled: false        # the hub's pages have no code
+
+website:
+  title: R packages
+  site-url: https://pkg.mitchelloharawild.com
+  description: R packages by Mitchell O'Hara-Wild, with links to their documentation, source and CRAN pages.
+  open-graph: true
+  twitter-card: true
+  search: false
+  navbar:
+    left:
+      - text: Packages
+        href: index.qmd
+    right:
+      - text: mitchelloharawild.com
+        href: https://www.mitchelloharawild.com
+      - icon: github
+        href: https://github.com/mitchelloharawild/mitchelloharawild.github.io
+        aria-label: Source repository on GitHub
+  page-footer:
+    left: "[Mitchell O'Hara-Wild](https://www.mitchelloharawild.com)"
+    right: "[Source on GitHub](https://github.com/mitchelloharawild/mitchelloharawild.github.io)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    include-in-header: _includes/analytics.html
+
+hub:
+  maintainer: mail@mitchelloharawild.com
+  categories:                 # GitHub topic: label. Only these become categories
+    time-series: Time series
+    forecasting: Forecasting
+    data-structures: Data structures
+    data-visualization: Data visualisation
+    ggplot2: ggplot2
+    statistics: Statistics
+    icons: Icons
+    rmarkdown: R Markdown
+    spatial: Spatial
+    developer-tools: Developer tools
+    scientific-computing: Scientific computing
+    education: Education
+  groups:                     # sections of the listing, in this order
+    time-series:
+      name: Time series & forecasting
+      blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+      color: "#0F766E"
+    vectors:
+      name: Vectors & data structures
+      blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+      color: "#4338CA"
+    graphics:
+      name: Graphics
+      blurb: Extensions to ggplot2, and tools for hexagon maps and tilings.
+      color: "#B4530A"
+    documents:
+      name: Documents & teaching
+      blurb: R Markdown and Quarto formats, icons, and quizzes.
+      color: "#BE185D"
+    tools:
+      name: Tools & science
+      blurb: File paths, spreadsheets and astronomy.
+      color: "#475569"
+  packages:
+    # Yours: one entry each
+    astronomyengine:
+      group: tools
+    distributional:
+      group: vectors
+    fable.prophet:
+      group: time-series
+    fable.tscount:
+      group: time-series
+    fromhere:
+      group: tools
+    ggicons:
+      group: graphics
+    ggquiver:
+      group: graphics
+    ggtime:
+      group: time-series
+    graphvec:
+      group: vectors
+    hexmap:
+      group: graphics
+      lifecycle: superseded
+    hextile:
+      group: graphics
+    icons:
+      group: documents
+    mixcel:
+      group: tools
+    mixtime:
+      group: time-series
+    rhind:
+      group: vectors
+    sigfig:
+      group: vectors
+    vecrep:
+      group: vectors
+    vecvec:
+      group: vectors
+    vitae:
+      group: documents
+    # Elsewhere
+    tidyverts/fable:
+      group: time-series
+    tidyverts/fabletools:
+      group: time-series
+    tidyverts/fasster:
+      group: time-series
+    tidyverts/feasts:
+      group: time-series
+    tidyverts/tsibble:
+      group: time-series
+    tidyverts/tsibbledata:
+      group: time-series
+    numbats/moodlequiz:
+      group: documents
+    # Left out: never proposed, and not reported as missing from r-universe
+    githubclassroom:
+      listed: false
+    startr-academy/qlcheckr:
+      listed: false
+  redirects: {}               # old path: new URL (absolute or root-relative)

@@ -1,0 +1,13 @@
+# Design notes, never committed
+_dev/
+
+# Generated during a build
+/_data/
+/_build/
+/logos/
+/hub.json
+/robots.txt
+/outcome.json
+/_site/
+/.quarto/
+__pycache__/
