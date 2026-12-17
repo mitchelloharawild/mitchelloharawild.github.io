@@ -23,7 +23,7 @@ import report  # noqa: E402
 from hubconfig import load_config  # noqa: E402
 
 FIX = ROOT / "tests" / "fixtures" / "report"
-QUARTO = (ROOT / "_quarto.yml").read_text(encoding="utf-8")
+QUARTO = (ROOT / "tests" / "fixtures" / "report" / "_quarto.yml").read_text(encoding="utf-8")  # a frozen copy
 REPO = "mitchelloharawild/mitchelloharawild.github.io"
 
 
