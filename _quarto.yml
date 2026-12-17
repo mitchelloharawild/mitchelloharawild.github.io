@@ -20,6 +20,7 @@ website:
   twitter-card: true
   search: false
   navbar:
+    title: pkg.mitchelloharawild.com
     left:
       - text: Packages
         href: index.qmd
@@ -35,8 +36,14 @@ website:
 
 format:
   html:
-    theme: [cosmo, styles.scss]
-    include-in-header: _includes/analytics.html
+    theme: [default, styles.scss]
+    page-layout: full
+    toc: false
+    anchor-sections: false
+    html-math-method: plain   # no MathJax, no third-party polyfill
+    include-in-header:
+      - _includes/fonts.html
+      - _includes/analytics.html
 
 hub:
   maintainer: mail@mitchelloharawild.com

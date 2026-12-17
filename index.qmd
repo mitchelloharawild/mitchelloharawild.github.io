@@ -1,0 +1,51 @@
+---
+# The listing ("F2"). Answers to the open questions in _dev/metadata.md,
+# "The listing page":
+#
+# - Order: by section (`hub: groups:` order, "Other" last), then by name,
+#   case-insensitively. collect.py writes _data/packages.yml in that order and
+#   the listing keeps it (`sort: false`); there is no sort UI and no
+#   `lifecycle-order`, `featured:` or `updated` ordering.
+# - Filtering: one text box, no category chips, no `categories: true`.
+#   It matches every typed word against the name, title, description and
+#   category labels (labels, not topic keys), hides sections with no match,
+#   says so when nothing matches, and needs JS: without it the box stays
+#   hidden and every card shows. Quarto's list.js filter isn't used (it can't
+#   hide empty sections): the template has no `.list` element, so list.js
+#   doesn't attach, and `filter-ui`/`sort-ui` aren't set.
+# - `description`: Quarto hands the field to the template untouched (no
+#   Markdown, no HTML stripping), so the pre-built HTML from collect.py is
+#   output raw; every other field is escaped. Note that Quarto's templates are
+#   lodash, where `<%-` escapes and `<%=` doesn't.
+# - Logo alt text: `image-alt` ("<name> hex logo"). Packages without a logo get
+#   a plain hexagon in the section's colour with the first letter of the name,
+#   hidden from screen readers (the name follows it).
+# - Logos are 52x60 in a fixed box, so cards don't move as they load.
+
+pagetitle: R packages
+listing:
+  id: hub-listing
+  contents: ./_data/packages.yml   # "./": Quarto skips listing paths starting with "_"
+  template: _listing/packages.ejs
+  sort: false                      # collect.py writes the items in display order
+  page-size: 10000                 # never paginate (list.js isn't used anyway)
+include-after-body: _includes/listing-filter.html
+---
+
+```{=html}
+<div class="hub-head">
+<div class="hub-intro">
+<span hidden></span><!-- so Quarto doesn't move the h1 into its own title block -->
+<h1 class="hub-title">R packages</h1>
+<p class="hub-lede">Grouped by what they’re for. Each card links to the documentation, source, issues and CRAN page.</p>
+</div>
+<label class="hub-filter" id="hub-filter" hidden>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<span class="visually-hidden">Filter packages by name, title, description or category</span>
+<input type="search" id="hub-filter-input" placeholder="Filter packages" autocomplete="off" spellcheck="false">
+</label>
+</div>
+```
+
+::: {#hub-listing}
+:::

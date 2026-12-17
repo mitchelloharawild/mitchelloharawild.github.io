@@ -1,0 +1,56 @@
+<script>
+/* Text filter for the package listing (index.qmd). Without JS the filter
+   stays hidden and every card shows. Matches every word typed against a
+   card's name, title, description and category labels; hides sections with
+   no match and updates their counts. */
+(function () {
+  var box = document.getElementById("hub-filter");
+  var input = document.getElementById("hub-filter-input");
+  var none = document.getElementById("hub-none");
+  if (!box || !input) return;
+  var sections = Array.prototype.map.call(document.querySelectorAll(".hub-section"), function (sec) {
+    var count = sec.querySelector(".hub-count");
+    return {
+      el: sec,
+      nav: document.querySelector('.hub-sections a[href="#' + sec.id + '"]'),
+      count: count,
+      total: count ? Number(count.getAttribute("data-total")) : 0,
+      cards: Array.prototype.map.call(sec.querySelectorAll(".pkg"), function (card) {
+        var text = [".pkg-name", ".pkg-title", ".pkg-desc"].map(function (sel) {
+          var el = card.querySelector(sel);
+          return el ? el.textContent : "";
+        });
+        text.push(card.getAttribute("data-categories") || "");
+        return { el: card, text: text.join(" ").replace(/\s+/g, " ").toLowerCase() };
+      })
+    };
+  });
+  var plural = function (n) { return n + (n === 1 ? " package" : " packages"); };
+
+  function apply() {
+    var q = input.value.trim();
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    sections.forEach(function (s) {
+      var n = 0;
+      s.cards.forEach(function (c) {
+        var ok = words.every(function (w) { return c.text.indexOf(w) !== -1; });
+        c.el.hidden = !ok;
+        if (ok) n++;
+      });
+      s.el.hidden = n === 0;
+      if (s.nav) s.nav.hidden = n === 0;
+      if (s.count) s.count.textContent = words.length && n !== s.total ? n + " of " + plural(s.total) : plural(s.total);
+      shown += n;
+    });
+    none.textContent = shown === 0 ? "No packages match \u201c" + q + "\u201d." : "";
+  }
+
+  box.hidden = false;
+  input.addEventListener("input", apply);
+  input.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && input.value) { input.value = ""; apply(); }
+  });
+  if (input.value) apply();   // a value the browser restored
+})();
+</script>

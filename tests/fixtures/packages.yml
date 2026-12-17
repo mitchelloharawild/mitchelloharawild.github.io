@@ -1,0 +1,590 @@
+# Sample _data/packages.yml for the listing template (hand-made from the 2026-12-17 survey)
+- name: fable
+  repo: tidyverts/fable
+  title: Forecasting Models for Tidy Time Series
+  description: Provides a collection of commonly used univariate and multivariate time series forecasting models including automatically selected exponential smoothing (ETS) and autoregressive…
+  version: 0.5.0.9000
+  cran: 0.5.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=fable
+  href: https://fable.tidyverts.org/
+  source: https://github.com/tidyverts/fable
+  issues: https://github.com/tidyverts/fable/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/fable
+  image: logos/fable.svg
+  image-alt: fable hex logo
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: tidyverts
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-11-26'
+- name: fable.prophet
+  repo: mitchelloharawild/fable.prophet
+  title: Prophet Modelling Interface for ’fable’
+  description: Allows prophet models from the ’prophet’ package to be used in a tidy workflow with the modelling interface of ’fabletools’.
+  version: 1.0.0.9000
+  cran: 1.0.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=fable.prophet
+  href: https://pkg.mitchelloharawild.com/fable.prophet/
+  source: https://github.com/mitchelloharawild/fable.prophet
+  issues: https://github.com/mitchelloharawild/fable.prophet/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/fable.prophet
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-10-11'
+- name: fable.tscount
+  repo: mitchelloharawild/fable.tscount
+  title: Fable Modelling Wrappers for ’tscount’
+  description: Allows tsglm models from the ’tscount’ package to be used in a tidy workflow with the modelling interface of ’fabletools’.
+  version: 0.0.0.9000
+  href: https://pkg.mitchelloharawild.com/fable.tscount/
+  source: https://github.com/mitchelloharawild/fable.tscount
+  issues: https://github.com/mitchelloharawild/fable.tscount/issues
+  categories: []
+  lifecycle: experimental
+  archived: false
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-01-29'
+- name: fabletools
+  repo: tidyverts/fabletools
+  title: Core Tools for Packages in the ’fable’ Framework
+  description: Provides tools, helpers and data structures for developing models and time series functions for ’fable’ and extension packages.
+  version: 0.8.0.9000
+  cran: 0.8.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=fabletools
+  href: https://fabletools.tidyverts.org/
+  source: https://github.com/tidyverts/fabletools
+  issues: https://github.com/tidyverts/fabletools/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/fabletools
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: tidyverts
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-12-15'
+- name: fasster
+  repo: tidyverts/fasster
+  title: Fast Additive Switching of Seasonality, Trend, and Exogenous Regressors
+  description: Implementation of the FASSTER (Forecasting with Additive Switching of Seasonality, Trend, and Exogenous Regressors) model for forecasting time series with multiple seasonal patterns.
+  version: 0.2.0.9000
+  cran: 0.2.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=fasster
+  href: https://fasster.tidyverts.org/
+  source: https://github.com/tidyverts/fasster
+  issues: https://github.com/tidyverts/fasster/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/fasster
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: tidyverts
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-02-02'
+- name: feasts
+  repo: tidyverts/feasts
+  title: Feature Extraction and Statistics for Time Series
+  description: Provides a collection of features, decomposition methods, statistical summaries and graphics functions for the analysing tidy time series data.
+  version: 0.5.0.9000
+  cran: 0.5.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=feasts
+  href: https://feasts.tidyverts.org/
+  source: https://github.com/tidyverts/feasts
+  issues: https://github.com/tidyverts/feasts/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/feasts
+  image: logos/feasts.svg
+  image-alt: feasts hex logo
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: tidyverts
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-12-11'
+- name: ggtime
+  repo: mitchelloharawild/ggtime
+  title: Grammar of Graphics and Plot Helpers for Time Series Visualization
+  description: Extends the capabilities of ’ggplot2’ by providing grammatical elements and plot helpers designed for visualizing temporal patterns.
+  version: 1.2.0.9000
+  cran: 1.2.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=ggtime
+  href: https://pkg.mitchelloharawild.com/ggtime/
+  source: https://github.com/mitchelloharawild/ggtime
+  issues: https://github.com/mitchelloharawild/ggtime/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/ggtime
+  image: logos/ggtime.svg
+  image-alt: ggtime hex logo
+  categories:
+  - ggplot2
+  lifecycle: stable
+  archived: false
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-12-10'
+- name: mixtime
+  repo: mitchelloharawild/mixtime
+  title: Mixed Temporal Vectors and Operations
+  description: Flexible time classes for time series analysis and forecasting with mixed temporal granularities.
+  version: 0.5.2.9000
+  cran: 0.5.2
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=mixtime
+  href: https://pkg.mitchelloharawild.com/mixtime/
+  source: https://github.com/mitchelloharawild/mixtime
+  issues: https://github.com/mitchelloharawild/mixtime/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/mixtime
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-12-11'
+- name: tsibble
+  repo: tidyverts/tsibble
+  title: Tidy Temporal Data Frames and Tools
+  description: Provides a ’tbl_ts’ class (the ’tsibble’) for temporal data in an data- and model-oriented format.
+  version: 1.2.0.9000
+  cran: 1.2.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=tsibble
+  href: https://tsibble.tidyverts.org/
+  source: https://github.com/tidyverts/tsibble
+  issues: https://github.com/tidyverts/tsibble/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/tsibble
+  image: logos/tsibble.svg
+  image-alt: tsibble hex logo
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: tidyverts
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-10-05'
+- name: tsibbledata
+  repo: tidyverts/tsibbledata
+  title: Diverse Datasets for ’tsibble’
+  description: Provides diverse datasets in the ’tsibble’ data structure.
+  version: 0.4.1.9000
+  cran: 0.4.1
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=tsibbledata
+  href: https://tsibbledata.tidyverts.org/
+  source: https://github.com/tidyverts/tsibbledata
+  issues: https://github.com/tidyverts/tsibbledata/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/tsibbledata
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: tidyverts
+  group: time-series
+  group-name: Time series & forecasting
+  group-blurb: Tidy temporal data, models, features and graphics, from the tidyverts and their extensions.
+  group-color: '#0F766E'
+  group-order: 1
+  updated: '2026-01-28'
+- name: distributional
+  repo: mitchelloharawild/distributional
+  title: Vectorised Probability Distributions
+  description: Vectorised distribution objects with tools for manipulating, visualising, and using probability distributions.
+  version: 0.9.0.9000
+  cran: 0.9.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=distributional
+  href: https://pkg.mitchelloharawild.com/distributional/
+  source: https://github.com/mitchelloharawild/distributional
+  issues: https://github.com/mitchelloharawild/distributional/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/distributional
+  image: logos/distributional.svg
+  image-alt: distributional hex logo
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: vectors
+  group-name: Vectors & data structures
+  group-blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+  group-color: '#4338CA'
+  group-order: 2
+  updated: '2026-12-17'
+- name: graphvec
+  repo: mitchelloharawild/graphvec
+  title: Vectorised Graph Data Structures
+  description: Extends vectors to include graph relationships between their elements, and offers tools to compute useful summaries of the graph structure for use in summarising, filtering, and…
+  version: 0.1.0
+  cran: 0.1.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=graphvec
+  href: https://pkg.mitchelloharawild.com/graphvec/
+  source: https://github.com/mitchelloharawild/graphvec
+  issues: https://github.com/mitchelloharawild/graphvec/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/graphvec
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: vectors
+  group-name: Vectors & data structures
+  group-blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+  group-color: '#4338CA'
+  group-order: 2
+  updated: '2026-10-08'
+- name: rhind
+  repo: mitchelloharawild/rhind
+  title: Exact Fractions as Vectors
+  description: A semantic data type for fractions, storing the numerator and denominator separately as whole numbers.
+  version: 0.1.0
+  href: https://pkg.mitchelloharawild.com/rhind/
+  source: https://github.com/mitchelloharawild/rhind
+  issues: https://github.com/mitchelloharawild/rhind/issues
+  categories: []
+  lifecycle: experimental
+  archived: false
+  group: vectors
+  group-name: Vectors & data structures
+  group-blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+  group-color: '#4338CA'
+  group-order: 2
+  updated: '2026-12-07'
+- name: sigfig
+  repo: mitchelloharawild/sigfig
+  title: Numeric Vectors with Known Precision
+  description: A semantic data type for numbers with known precision, given as significant figures or decimal places.
+  version: 0.1.0
+  href: https://pkg.mitchelloharawild.com/sigfig/
+  source: https://github.com/mitchelloharawild/sigfig
+  issues: https://github.com/mitchelloharawild/sigfig/issues
+  categories: []
+  lifecycle: experimental
+  archived: false
+  group: vectors
+  group-name: Vectors & data structures
+  group-blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+  group-color: '#4338CA'
+  group-order: 2
+  updated: '2026-12-08'
+- name: vecrep
+  repo: mitchelloharawild/vecrep
+  title: Compact Vector Replication
+  description: Replicates vectors using ALTREP (Alternative Representations for R Objects), avoiding unnecessary memory allocation.
+  version: 0.1.0.9000
+  cran: 0.1.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=vecrep
+  href: https://pkg.mitchelloharawild.com/vecrep/
+  source: https://github.com/mitchelloharawild/vecrep
+  issues: https://github.com/mitchelloharawild/vecrep/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/vecrep
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: vectors
+  group-name: Vectors & data structures
+  group-blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+  group-color: '#4338CA'
+  group-order: 2
+  updated: '2026-07-08'
+- name: vecvec
+  repo: mitchelloharawild/vecvec
+  title: Construct Mixed Type Data Structures with Vectors of Vectors
+  description: Mixed type vectors are useful for combining semantically similar classes.
+  version: 2.0.0.9000
+  cran: 2.0.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=vecvec
+  href: https://pkg.mitchelloharawild.com/vecvec/
+  source: https://github.com/mitchelloharawild/vecvec
+  issues: https://github.com/mitchelloharawild/vecvec/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/vecvec
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: vectors
+  group-name: Vectors & data structures
+  group-blurb: New kinds of vectors for distributions, fractions, precision, graphs and mixed types.
+  group-color: '#4338CA'
+  group-order: 2
+  updated: '2026-12-07'
+- name: ggicons
+  repo: mitchelloharawild/ggicons
+  title: Icon Geometries for ’ggplot2’
+  description: Provides icon geometries for ’ggplot2’, using vector icon sets from the ’icons’ package.
+  version: 0.1.0.9000
+  cran: 0.1.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=ggicons
+  href: https://pkg.mitchelloharawild.com/ggicons/
+  source: https://github.com/mitchelloharawild/ggicons
+  issues: https://github.com/mitchelloharawild/ggicons/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/ggicons
+  categories:
+  - ggplot2
+  lifecycle: stable
+  archived: false
+  group: graphics
+  group-name: Graphics
+  group-blurb: Extensions to ggplot2, and tools for hexagon maps and tilings.
+  group-color: '#B4530A'
+  group-order: 3
+  updated: '2026-12-11'
+- name: ggquiver
+  repo: mitchelloharawild/ggquiver
+  title: Quiver Plots for ’ggplot2’
+  description: An extension of ’ggplot2’ to provide quiver plots to visualise vector fields.
+  version: 0.5.0.9000
+  cran: 0.5.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=ggquiver
+  href: https://pkg.mitchelloharawild.com/ggquiver/
+  source: https://github.com/mitchelloharawild/ggquiver
+  issues: https://github.com/mitchelloharawild/ggquiver/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/ggquiver
+  categories:
+  - ggplot2
+  lifecycle: stable
+  archived: false
+  group: graphics
+  group-name: Graphics
+  group-blurb: Extensions to ggplot2, and tools for hexagon maps and tilings.
+  group-color: '#B4530A'
+  group-order: 3
+  updated: '2026-08-20'
+- name: hexmap
+  repo: mitchelloharawild/hexmap
+  title: Convert a Map into a Hexagon Tile Map
+  description: Converts a map of regions, as an ’sf’ object, into a map of equally sized hexagons with one hexagon for each region.
+  version: 0.0.0.9000
+  href: https://pkg.mitchelloharawild.com/hexmap/
+  source: https://github.com/mitchelloharawild/hexmap
+  issues: https://github.com/mitchelloharawild/hexmap/issues
+  image: logos/hexmap.svg
+  image-alt: hexmap hex logo
+  categories: []
+  lifecycle: superseded
+  archived: false
+  group: graphics
+  group-name: Graphics
+  group-blurb: Extensions to ggplot2, and tools for hexagon maps and tilings.
+  group-color: '#B4530A'
+  group-order: 3
+  updated: '2026-11-17'
+- name: hextile
+  repo: mitchelloharawild/hextile
+  title: Generate Hex Sticker Tiling Graphics
+  description: Creates print-ready tiling graphics filled with a grid of hexagons sized to the standard hex sticker dimensions (5.08 cm circumdiameter).
+  version: 0.1.0
+  href: https://pkg.mitchelloharawild.com/hextile/
+  source: https://github.com/mitchelloharawild/hextile
+  issues: https://github.com/mitchelloharawild/hextile/issues
+  categories:
+  - ggplot2
+  lifecycle: experimental
+  archived: false
+  group: graphics
+  group-name: Graphics
+  group-blurb: Extensions to ggplot2, and tools for hexagon maps and tilings.
+  group-color: '#B4530A'
+  group-order: 3
+  updated: '2026-06-03'
+- name: icons
+  repo: mitchelloharawild/icons
+  title: Easily Insert SVG Icons into R Outputs
+  description: Provides tools to download, style, and insert scalable vector graphics (SVG) icons into R output, such as ’R Markdown’ and ’Quarto’ documents, ’Shiny’ apps, ’gt’ tables, and ’ggplot2’…
+  version: 1.0.0.9000
+  cran: 1.0.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=icons
+  href: https://pkg.mitchelloharawild.com/icons/
+  source: https://github.com/mitchelloharawild/icons
+  issues: https://github.com/mitchelloharawild/icons/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/icons
+  image: logos/icons.svg
+  image-alt: icons hex logo
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: documents
+  group-name: Documents & teaching
+  group-blurb: R Markdown and Quarto formats, icons, and quizzes.
+  group-color: '#BE185D'
+  group-order: 4
+  updated: '2026-09-03'
+- name: moodlequiz
+  repo: numbats/moodlequiz
+  title: R Markdown format for ’Moodle’ XML cloze quizzes
+  description: Enables the creation of ’Moodle’ quiz questions using literate programming with R Markdown.
+  version: 0.2.1.9000
+  cran: 0.2.1
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=moodlequiz
+  href: https://numbats.github.io/moodlequiz/
+  source: https://github.com/numbats/moodlequiz
+  issues: https://github.com/numbats/moodlequiz/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/moodlequiz
+  categories: []
+  lifecycle: stable
+  archived: false
+  owner: numbats
+  group: documents
+  group-name: Documents & teaching
+  group-blurb: R Markdown and Quarto formats, icons, and quizzes.
+  group-color: '#BE185D'
+  group-order: 4
+  updated: '2026-04-10'
+- name: vitae
+  repo: mitchelloharawild/vitae
+  title: Curriculum Vitae for R Markdown
+  description: Provides templates and functions to simplify the production and maintenance of curriculum vitae.
+  version: 0.7.0
+  cran: 0.7.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=vitae
+  href: https://pkg.mitchelloharawild.com/vitae/
+  source: https://github.com/mitchelloharawild/vitae
+  issues: https://github.com/mitchelloharawild/vitae/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/vitae
+  image: logos/vitae.svg
+  image-alt: vitae hex logo
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: documents
+  group-name: Documents & teaching
+  group-blurb: R Markdown and Quarto formats, icons, and quizzes.
+  group-color: '#BE185D'
+  group-order: 4
+  updated: '2026-08-21'
+- name: astronomyengine
+  repo: mitchelloharawild/astronomyengine
+  title: R Bindings to the ’Astronomy Engine’ C Library
+  description: Provides access to the ’Astronomy Engine’ C library (https://github.com/cosinekitty/astronomy) by Don Cross.
+  version: 0.1.0.9000
+  cran: 0.1.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=astronomyengine
+  href: https://pkg.mitchelloharawild.com/astronomyengine/
+  source: https://github.com/mitchelloharawild/astronomyengine
+  issues: https://github.com/mitchelloharawild/astronomyengine/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/astronomyengine
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: tools
+  group-name: Tools & science
+  group-blurb: File paths, spreadsheets and astronomy.
+  group-color: '#475569'
+  group-order: 5
+  updated: '2026-03-02'
+- name: fromhere
+  repo: mitchelloharawild/fromhere
+  title: File Paths Relative to Project Roots
+  description: Provides a set of helper functions for constructing file paths relative to the root of various types of projects, such as R packages, Git repositories, and more.
+  version: 0.1.0
+  cran: 0.1.0
+  cran-date: '2026-11-02'
+  cran-url: https://cran.r-project.org/package=fromhere
+  href: https://pkg.mitchelloharawild.com/fromhere/
+  source: https://github.com/mitchelloharawild/fromhere
+  issues: https://github.com/mitchelloharawild/fromhere/issues
+  universe: mitchelloharawild
+  universe-url: https://mitchelloharawild.r-universe.dev/fromhere
+  categories: []
+  lifecycle: stable
+  archived: false
+  group: tools
+  group-name: Tools & science
+  group-blurb: File paths, spreadsheets and astronomy.
+  group-color: '#475569'
+  group-order: 5
+  updated: '2025-01-14'
+- name: mixcel
+  repo: mitchelloharawild/mixcel
+  title: Read Excel Cells with Their Types, Formatting and Metadata
+  description: Read spreadsheets into R without losing information.
+  version: 0.0.0.9000
+  href: https://pkg.mitchelloharawild.com/mixcel/
+  source: https://github.com/mitchelloharawild/mixcel
+  issues: https://github.com/mitchelloharawild/mixcel/issues
+  categories: []
+  lifecycle: experimental
+  archived: false
+  group: tools
+  group-name: Tools & science
+  group-blurb: File paths, spreadsheets and astronomy.
+  group-color: '#475569'
+  group-order: 5
+  updated: '2026-12-09'
+- name: grafts
+  repo: mitchelloharawild/grafts
+  title: Grafting Models onto Time Series
+  description: An example package with no group, archived on CRAN, see &lt;<a href="https://doi.org/10.1000/xyz">doi:10.1000/xyz</a>&gt;.
+  version: 0.1.0
+  cran-archived: true
+  cran-archived-date: '2024-03-01'
+  cran-url: https://cran.r-project.org/package=grafts
+  href: https://pkg.mitchelloharawild.com/grafts/
+  source: https://github.com/mitchelloharawild/grafts
+  issues: https://github.com/mitchelloharawild/grafts/issues
+  categories: []
+  lifecycle: experimental
+  archived: true
+  group: other
+  group-name: Other
+  group-blurb: ''
+  group-color: '#475569'
+  group-order: 99
+  updated: '2025-01-01'

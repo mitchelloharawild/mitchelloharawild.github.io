@@ -1,0 +1,15 @@
+---
+# Served by GitHub Pages for any missing path on the domain, at any depth.
+# `site-url` in _quarto.yml makes Quarto write absolute site_libs/ and
+# navbar links in 404.html. The listing link is absolute for the same reason.
+pagetitle: Page not found
+---
+
+::: hub-404
+# This page doesn't exist
+
+The address may be mistyped, or the page may have moved or been removed.
+
+- [All R packages](https://pkg.mitchelloharawild.com/)
+- [Mitchell O'Hara-Wild's website](https://www.mitchelloharawild.com)
+:::

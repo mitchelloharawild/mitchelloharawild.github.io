@@ -1,0 +1,83 @@
+```{=html}
+<%
+/*
+  The package listing ("F2"): sections by group, a grid of cards in each.
+
+  Quarto runs this through lodash templates, not EJS proper, so the tags
+  mean the opposite of EJS:
+    "<" "%-"  HTML-escapes   (used for every field)
+    "<" "%="  outputs raw    (only `description`, pre-built trusted HTML
+                              from scripts/collect.py, and the fixed icons)
+  The whole output sits in a raw-HTML block so Pandoc leaves it alone; Quarto
+  passes `description` through untouched (no Markdown processing).
+
+  Items arrive in display order (group, then name; `sort: false`), so a new
+  section starts whenever `group` changes. No element has the class `list`,
+  so Quarto's list.js filter doesn't attach; _includes/listing-filter.html
+  does the filtering.
+*/
+const counts = {};
+for (const it of items) { counts[it.group] = (counts[it.group] || 0) + 1; }
+const sections = [];
+for (const it of items) {
+  const last = sections[sections.length - 1];
+  if (!last || last.id !== it.group) {
+    sections.push({ id: it.group, name: it['group-name'] || it.group,
+                    blurb: it['group-blurb'] || '', color: it['group-color'] || '#475569',
+                    items: [] });
+  }
+  sections[sections.length - 1].items.push(it);
+}
+const plural = (n) => n + (n === 1 ? ' package' : ' packages');
+const svg = (body, extra) => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"' + (extra || '') + '>' + body + '</svg>';
+const icons = {
+  docs: svg('<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>'),
+  source: svg('<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>'),
+  issues: svg('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/>'),
+  cran: svg('<path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/>'),
+  universe: svg('<circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(-25 12 12)"/>')
+};
+%>
+<nav class="hub-sections" aria-label="Sections">
+<% for (const s of sections) { %><a href="#<%- s.id %>"><%- s.name %></a><% } %>
+</nav>
+<p class="hub-none" id="hub-none" role="status" aria-live="polite"></p>
+<% for (const s of sections) { %>
+<section class="hub-section" id="<%- s.id %>" aria-labelledby="<%- s.id %>-name">
+<div class="hub-section-head">
+<div class="hub-section-meta"><span class="hub-hex" aria-hidden="true" style="background: <%- s.color %>"></span><span class="hub-count" data-total="<%- s.items.length %>"><%- plural(s.items.length) %></span></div>
+<h2 class="hub-section-name" id="<%- s.id %>-name"><%- s.name %></h2>
+<% if (s.blurb) { %><p class="hub-section-blurb"><%- s.blurb %></p><% } %>
+</div>
+<div class="hub-grid">
+<% for (const it of s.items) {
+     const name = it.name;
+     const life = it.lifecycle && it.lifecycle !== 'stable' ? it.lifecycle : '';
+     const cats = (it.categories || []).join(', ');
+%>
+<article class="pkg" data-categories="<%- cats %>">
+<div class="pkg-head">
+<% if (it.image) { %><img class="pkg-logo" src="<%- it.image %>" alt="<%- it['image-alt'] || (name + ' hex logo') %>" width="52" height="60" loading="lazy" decoding="async"><% } else { %><div class="pkg-logo pkg-hexlogo" aria-hidden="true" style="background: <%- it['group-color'] || '#475569' %>"><%- name.charAt(0) %></div><% } %>
+<div class="pkg-headtext">
+<div class="pkg-nameline">
+<h3 class="pkg-name"><a href="<%- it.href %>"><%- name %></a></h3>
+<% if (life || it.archived || it.owner) { %><span class="pkg-badges"><% if (life) { %><span class="badge-pkg badge-<%- life %>"><%- life %></span><% } %><% if (it.archived) { %><span class="badge-pkg badge-archived" title="The repository is archived on GitHub">archived</span><% } %><% if (it.owner) { %><span class="badge-pkg badge-owner" title="Repository owner"><%- it.owner %></span><% } %></span><% } %>
+</div>
+<% if (it.title) { %><p class="pkg-title"><%- it.title %></p><% } %>
+</div>
+</div>
+<% if (it.description) { %><p class="pkg-desc"><%= it.description %></p><% } %>
+<div class="pkg-links">
+<a class="pkg-ic" href="<%- it.href %>" aria-label="<%- name %> documentation" title="Documentation"><%= icons.docs %></a>
+<% if (it.source) { %><a class="pkg-ic" href="<%- it.source %>" aria-label="<%- name %> source code" title="Source"><%= icons.source %></a><% } %>
+<% if (it.issues) { %><a class="pkg-ic" href="<%- it.issues %>" aria-label="<%- name %> issues" title="Issues"><%= icons.issues %></a><% } %>
+<% if (it['cran-url']) { %><a class="pkg-ic" href="<%- it['cran-url'] %>" aria-label="<%- name %> on CRAN<%- it.cran ? '' : ' (archived)' %>" title="CRAN"><%= icons.cran %></a><% } %>
+<% if (it['universe-url']) { %><a class="pkg-ic" href="<%- it['universe-url'] %>" aria-label="<%- name %> on r-universe" title="r-universe"><%= icons.universe %></a><% } %>
+<% if (it.cran) { %><span class="pkg-version" title="Version on CRAN">v<%- it.cran %></span><% } else if (it['cran-archived']) { %><span class="pkg-version pkg-version-none" title="<%- it['cran-archived-date'] ? 'Archived on CRAN on ' + it['cran-archived-date'] : 'Archived on CRAN' %>">archived on CRAN</span><% } else { %><span class="pkg-version pkg-version-none">not on CRAN</span><% } %>
+</div>
+</article>
+<% } %>
+</div>
+</section>
+<% } %>
+```
