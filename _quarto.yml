@@ -87,6 +87,8 @@ hub:
       listed: false
     startr-academy/qlcheckr:
       listed: false
+    fable.tscount:
+      listed: false
     # Time series & forecasting
     tidyverts/fable:
       group: time-series
@@ -101,8 +103,6 @@ hub:
     tidyverts/tsibbledata:
       group: time-series
     fable.prophet:
-      group: time-series
-    fable.tscount:
       group: time-series
     # Vectors & data structures
     distributional:
