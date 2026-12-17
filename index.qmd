@@ -37,7 +37,6 @@ include-after-body: _includes/listing-filter.html
 <div class="hub-intro">
 <span hidden></span><!-- so Quarto doesn't move the h1 into its own title block -->
 <h1 class="hub-title">R packages</h1>
-<p class="hub-lede">Grouped by what they’re for. Each card links to the documentation, source, issues and CRAN page.</p>
 </div>
 <label class="hub-filter" id="hub-filter" hidden>
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
