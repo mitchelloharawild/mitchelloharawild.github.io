@@ -165,6 +165,12 @@ input:focus-visible {
   &[hidden] {
     display: none;
   }
+  // Quarto injects `section:target::before` as a navbar spacer; in this flex
+  // row it becomes an item and the gap indents the heading. scroll-margin-top
+  // above already does that job.
+  &:target::before {
+    content: none;
+  }
 }
 .hub-section-head {
   flex: 1 1 220px;
