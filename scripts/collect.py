@@ -672,8 +672,13 @@ def make_card(st: dict, rest: dict, entry: Entry | None, cfg: Config, cran: dict
     return c
 
 
-def sort_cards(cards: list[dict]) -> list[dict]:
-    return sorted(cards, key=lambda c: (c["group-order"], c["name"].lower(), c["name"]))
+def sort_cards(cards: list[dict], position: dict[str, int] | None = None) -> list[dict]:
+    """Sections in `hub: groups:` order; within one, the order of the entries
+    under `hub: packages:`, then packages without an entry by name."""
+    position = position or {}
+    last = len(position)
+    return sorted(cards, key=lambda c: (c["group-order"], position.get(c["name"], last),
+                                        c["name"].lower(), c["name"]))
 
 
 # ====================================================================== logos
@@ -861,6 +866,8 @@ def collect(net: Net, cfg: Config, root: Path, *, refresh: bool = False, search:
         shutil.rmtree(logos_dir)
     logos_dir.mkdir(parents=True)
     cards = []
+    position: dict[str, int] = {}
+    keys = list(cfg.entries)
     lint: dict[str, list[str]] = {}
     for k in listed:
         st = repos_state[k]
@@ -876,12 +883,14 @@ def collect(net: Net, cfg: Config, root: Path, *, refresh: bool = False, search:
         entry = entry_of.get(k)
         card = make_card(st, cands[k], entry, cfg, cran.get(pk["name"]), universes.get(pk["name"]), image)
         cards.append(card)
+        if entry:
+            position[card["name"]] = keys.index(entry.repo.lower()) if entry.repo.lower() in keys else len(keys)
         msgs = list(pk.get("lint") or [])
         if not entry or not entry.group:
             msgs.append("no `group` under `hub: packages:`: listed under \"Other\"")
         if msgs:
             lint[pk["name"]] = msgs
-    cards = sort_cards(cards)
+    cards = sort_cards(cards, position)
 
     proposal_new = []
     for k in discovered:

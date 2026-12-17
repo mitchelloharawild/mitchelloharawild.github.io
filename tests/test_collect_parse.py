@@ -264,6 +264,13 @@ class TestMapping(unittest.TestCase):
                  [("zeta", 1), ("Alpha", 2), ("beta", 1), ("alpha2", 99), ("Gamma", 1)]]
         self.assertEqual([c["name"] for c in collect.sort_cards(cards)], ["beta", "Gamma", "zeta", "Alpha", "alpha2"])
 
+    def test_sort_follows_entry_order_within_a_group(self):
+        cards = [{"name": n, "group-order": g} for n, g in
+                 [("fable.prophet", 1), ("fable", 1), ("tsibble", 1), ("new", 1), ("aaa", 1), ("vecvec", 2)]]
+        pos = {"fable": 0, "tsibble": 1, "fable.prophet": 2, "vecvec": 3}
+        self.assertEqual([c["name"] for c in collect.sort_cards(cards, pos)],
+                         ["fable", "tsibble", "fable.prophet", "aaa", "new", "vecvec"])
+
 
 class TestLint(unittest.TestCase):
     def test_lint(self):

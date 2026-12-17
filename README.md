@@ -28,7 +28,7 @@ Everything is under `hub:` in `_quarto.yml`:
 
 - `packages`: one entry per listed package, keyed by repo (`ggtime` or
   `owner/repo`). Optional settings are `group`, `lifecycle`, `categories` and
-  `listed: false`.
+  `listed: false`. Within a section, cards follow the order of these entries.
 - `groups`: the sections of the listing, in order.
 - `categories`: the GitHub topics used as categories.
 - `redirects`: old paths that now point somewhere else.
