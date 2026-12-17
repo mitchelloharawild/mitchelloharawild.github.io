@@ -1,0 +1,1776 @@
+{
+ "_comment": [
+  "Recorded from real answers on 2026-12-17, trimmed by make_github_fixture.py.",
+  "Emails replaced by maintainer@example.org; logos replaced by placeholders.",
+  "SYNTHETIC: the two r-universe maintainer searches (answer shape ASSUMED: {results: [...]}, to confirm on the first CI run), the DESCRIPTION of workshop-fable-2025 (no NAMESPACE), and grafts' CRAN lookups and logo."
+ ],
+ "graphql": {
+  "mitchelloharawild/calcal": null,
+  "mitchelloharawild/ggtime": {
+   "defaultBranchRef": {
+    "name": "main",
+    "target": {
+     "committedDate": "2026-12-10T11:03:34Z"
+    }
+   },
+   "desc": {
+    "text": "Package: ggtime\nTitle: Grammar of Graphics and Plot Helpers for Time Series Visualization\nVersion: 1.2.0.9000\nAuthors@R: c(\n      person(\n        given = \"Mitchell\",\n        family = \"O'Hara-Wild\",\n        role = c(\"aut\", \"cre\"),\n        email = \"maintainer@example.org\",\n        comment = c(ORCID = \"0000-0001-6729-7695\")\n      ),\n      person(\n        given = \"Cynthia A.\", \n        family = \"Huang\",\n        role = c(\"aut\"), \n        comment = c(ORCID = \"0000-0002-9218-987X\")\n      ),\n      person(\n        given = \"Matthew\", \n        family = \"Kay\",\n        role = c(\"aut\"), \n        comment = c(ORCID = \"0000-0001-9446-0419\")\n      ),\n      person(\n        given = \"Rob\",\n        family = \"Hyndman\",\n        role = c(\"aut\"),\n        comment = c(ORCID = \"0000-0002-2140-5352\")\n      ),\n      person(\n        given = \"Earo\",\n        family = \"Wang\",\n        role = c(\"ctb\"),\n        comment = c(ORCID = \"0000-0001-6448-5260\")\n      )\n    )\nDescription: Extends the capabilities of 'ggplot2' by providing grammatical\n    elements and plot helpers designed for visualizing temporal patterns. The \n    package implements a grammar of temporal graphics, which leverages calendar\n    structures to highlight changes over time. The package also provides plot \n    helper functions to quickly produce commonly used time series graphics,\n    including time plots, season plots, and seasonal sub-series plots.\nLicense: GPL (>= 3)\nURL: https://pkg.mitchelloharawild.com/ggtime/, https://github.com/mitchelloharawild/ggtime\nImports:\n    ggplot2,\n    grid,\n    gtable,\n    lifecycle,\n    rlang,\n    scales,\n    tsibble,\n    fabletools,\n    dplyr,\n    tidyr,\n    vctrs,\n    cli,\n    vecvec,\n    mixtime (>= 0.5.1),\n    S7,\n    utils\nSuggests:\n    testthat (>= 3.2.0),\n    tibble,\n    tsibbledata,\n    lubridate,\n    feasts,\n    fable,\n    ggrepel,\n    roxygen2,\n    ggdist,\n    distributional,\n    vdiffr,\n    svglite,\n    fontquiver,\n    sysfonts,\n    showtext,\n    knitr,\n    rmarkdown\nVignetteBuilder: knitr\nConfig/testthat/edition: 3\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nBugReports: https://github.com/mitchelloharawild/ggtime/issues\nConfig/roxygen2/version: 8.0.0\n"
+   },
+   "figures": {
+    "entries": [
+     {
+      "name": "README-coordcalendar-1.png",
+      "object": {
+       "byteSize": 118760
+      },
+      "oid": "9249f208171741a97f61a8848d62364670ba4d2b",
+      "type": "blob"
+     },
+     {
+      "name": "README-coordloop-1.png",
+      "object": {
+       "byteSize": 171794
+      },
+      "oid": "a7255c87472c768c3dcf578b80295bb2c93dd3d4",
+      "type": "blob"
+     },
+     {
+      "name": "README-example-1.png",
+      "object": {
+       "byteSize": 42059
+      },
+      "oid": "83b933b5f507054e5a435fd87a9fa07cfd34d668",
+      "type": "blob"
+     },
+     {
+      "name": "README-example-2.png",
+      "object": {
+       "byteSize": 121788
+      },
+      "oid": "655c99c3b5c9957ff46a5b2f2bc7923e356af575",
+      "type": "blob"
+     },
+     {
+      "name": "README-example-3.png",
+      "object": {
+       "byteSize": 66027
+      },
+      "oid": "757e354b42b3a3e7d61189aa85699ab028124f79",
+      "type": "blob"
+     },
+     {
+      "name": "README-geomtimeline-1.png",
+      "object": {
+       "byteSize": 62367
+      },
+      "oid": "1bded8331664d3d453c55e068097d516678da12e",
+      "type": "blob"
+     },
+     {
+      "name": "README-scalemixtime-1.png",
+      "object": {
+       "byteSize": 67895
+      },
+      "oid": "c7b4d8468e2f496a634d8929e419aff5565bb822",
+      "type": "blob"
+     },
+     {
+      "name": "README-seasonplot-1.png",
+      "object": {
+       "byteSize": 176232
+      },
+      "oid": "869c6e9a5d0dc7a02d14640cff5f7c62f318e8ee",
+      "type": "blob"
+     },
+     {
+      "name": "README-timeplot-1.png",
+      "object": {
+       "byteSize": 51500
+      },
+      "oid": "8de4c185dfb6656043c2d98c75fde2b7c38be22f",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-archived.svg",
+      "object": {
+       "byteSize": 967
+      },
+      "oid": "48f72a6f3f8e8e89d355de944547d9af9d64a2dd",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-defunct.svg",
+      "object": {
+       "byteSize": 964
+      },
+      "oid": "01452e5fb11710de89f668df6a6ca88d6d23e2e3",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-deprecated.svg",
+      "object": {
+       "byteSize": 970
+      },
+      "oid": "4baaee01cda5e180b8367fc928d09ad4f0e8e22b",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-experimental.svg",
+      "object": {
+       "byteSize": 974
+      },
+      "oid": "d1d060e9239578e51be0b512ff4c18d9581d5e5d",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-maturing.svg",
+      "object": {
+       "byteSize": 966
+      },
+      "oid": "df71310144f2fd5f857bbc6e945f439f427c3d4a",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-questioning.svg",
+      "object": {
+       "byteSize": 972
+      },
+      "oid": "08ee0c903f740a09d8d4fb5f7bc44c448d9dcaf2",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-stable.svg",
+      "object": {
+       "byteSize": 956
+      },
+      "oid": "e015dc811024dda3ea8dd1aef5fe40f3a3cbb210",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-superseded.svg",
+      "object": {
+       "byteSize": 971
+      },
+      "oid": "75f24f5534715ce5a31f2d830aacfde6f741bf64",
+      "type": "blob"
+     },
+     {
+      "name": "logo.svg",
+      "object": {
+       "byteSize": 57347
+      },
+      "oid": "9622a35f6332466df6dbb5a0cee85a7c8348e99f",
+      "type": "blob"
+     },
+     {
+      "name": "teaser.svg",
+      "object": {
+       "byteSize": 264776
+      },
+      "oid": "3363f9d0c501218cde700cf4c31ec9a11294f449",
+      "type": "blob"
+     }
+    ]
+   },
+   "hex": {
+    "entries": [
+     {
+      "name": "ggtime-icon.png",
+      "object": {
+       "byteSize": 11312
+      },
+      "oid": "055caf20abfec8a48eeddde01f85b842b63775e1",
+      "type": "blob"
+     },
+     {
+      "name": "ggtime.pdf",
+      "object": {
+       "byteSize": 37640
+      },
+      "oid": "edc408f0403cfe8269023247ba9037c0c1469344",
+      "type": "blob"
+     },
+     {
+      "name": "ggtime.png",
+      "object": {
+       "byteSize": 81083
+      },
+      "oid": "12ef2a1388ca98f798543474e5e4909b11cd3880",
+      "type": "blob"
+     },
+     {
+      "name": "ggtime.svg",
+      "object": {
+       "byteSize": 57342
+      },
+      "oid": "4477ea1fc2fd499a4027eef955379327349bec2f",
+      "type": "blob"
+     }
+    ]
+   },
+   "nameWithOwner": "mitchelloharawild/ggtime",
+   "pkgdown": {
+    "text": "url: https://pkg.mitchelloharawild.com/ggtime/\n\ntemplate:\n  opengraph:\n    image:\n      src: pkgdown/social-card.png\n      alt: \"The ggtime hex sticker\"\n    twitter:\n      creator: \"@mitchoharawild\"\n      card: summary\n  params:\n    bootswatch: cosmo\n  includes:\n    in_header: |\n      <!-- Privacy-friendly analytics by Plausible -->\n      <script async src=\"https://track.mitchelloharawild.com/js/pa-hMJNm4vrMJmtfgDWedFn0.js\"></script>\n      <script>\n        window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};\n        plausible.init()\n      </script>\n\ndevelopment:\n  mode: auto\n\nauthors:\n  Rob Hyndman:\n    href: http://robjhyndman.com\n  Mitchell O'Hara-Wild:\n    href: https://mitchelloharawild.com\n  Cynthia A. Huang:\n    href: https://www.cynthiahqy.com\n  Matthew Kay:\n    href: https://www.mjskay.com\n\nnavbar:\n  type: default\n  left:\n  - text: Reference\n    href: reference/index.html\n  - text: Changelog\n    href: news/index.html\n  - text: Vignettes\n    menu:\n    - text: Arranging time to reveal repeating patterns\n      href: articles/time-arrangements.html\n  right:\n  - icon: fa-github fa-lg\n    href: https://github.com/mitchelloharawild/ggtime\n\nreference:\n- title: Plot helpers\n  desc: >\n    Plot helper functions suitable for quickly creating time series plots during a data analysis workflow. These functions are convenient to use, but have limited customisation options. For more control, use the grammar extensions to construct the plots directly.\n  contents:\n    - starts_with(\"gg_\")\n    - starts_with(\"autoplot\")\n    - starts_with(\"autolayer\")\n- title: Grammar extensions\n  desc: >\n    Extensions to the ggplot2 grammar of graphics for plotting time series data. These functions provide greater customisation options than the plot helpers, but require more code to set up.\n  contents:\n    - starts_with(\"geom_\")\n    - starts_with(\"stat_\")\n    - starts_with(\"scale_\")\n    - starts_with(\"guide_\")\n    - starts_with(\"coord_\")\n    - starts_with(\"facet_\")\n    - starts_with(\"theme_\")\n    - starts_with(\"range_\")\n    - aes_nudge\n    - transform_warp\n"
+   },
+   "pkgdown2": null,
+   "readme": {
+    "text": "\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# ggtime <a href=\"https://pkg.mitchelloharawild.com/ggtime/\"><img src=\"man/figures/logo.svg\" align=\"right\" height=\"139\" alt=\"ggtime website\" /></a>\n\n<!-- badges: start -->\n[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)\n[![CRAN status](https://www.r-pkg.org/badges/version/ggtime)](https://CRAN.R-project.org/package=ggtime)\n[![R-CMD-check](https://github.com/mitchelloharawild/ggtime/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/ggtime/actions/workflows/R-CMD-check.yaml)\n<!-- badges: end -->\n\nThe ggtime package extends the capabilities of ‘ggplot2’ by providing\ngrammatical elements and plot helpers designed for visualizing time\nseries patterns. These functions use calendar structures implemented in\nthe mixtime package to help explore common time series patterns\nincluding trend, seasonality, cycles, and holidays.\n\n<img src=\"man/figures/teaser.svg\" alt=\"Overview of the ggtime grammar of temporal graphics. Temporal semantics (granularity, calendar, time zone, and cyclical time) feed the time column of the data, which passes through composable scale, geom, and coord layers. This gives semantic validity for DST transitions, cycle contiguity, and granularity alignment, and interoperability with uncertainty, facets, and other geometries.\" width=\"100%\" />\n\nThe plot helper functions make use of the tsibble data format in order\nto quickly and easily produce common time series plots. These plots can\nalso be constructed with the underlying grammar elements, which allows\ngreater flexibility in producing custom time series visualisations. The\nexamples below cover both: plot helpers first, then the grammar elements\nthey’re built from.\n\n## Installation\n\nYou can install the **stable** version from\n[CRAN](https://cran.r-project.org/package=ggtime):\n\n``` r\ninstall.packages(\"ggtime\")\n```\n\nYou can install the development version of ggtime from\n[GitHub](https://github.com/) with:\n\n``` r\n# install.packages(\"remotes\")\nremotes::install_github(\"mitchelloharawild/ggtime\")\n```\n\n## Plot helpers\n\nPlot helper functions turn a tsibble into a complete time series graphic\nin one call, such as a time plot or a seasonal plot. They’re quick to\nuse, but only offer as much customisation as their arguments allow.\n\nThe simplest time series visualisation is the time plot, which shows\ntime continuously on the x-axis with the measured variable on the\ny-axis. This is useful for identifying patterns that persist over a long\nperiod of time, such as trends and seasonality. `autoplot()` creates a\ntime plot directly from a tsibble.\n\n``` r\nlibrary(ggtime)\nlibrary(ggplot2)\nlibrary(tsibble)\nlibrary(dplyr)\n\ntsibbledata::aus_production |>\n  autoplot(Beer)\n```\n\n<img src=\"man/figures/README-timeplot-1.png\" alt=\"Line chart of quarterly Australian beer production from 1956 to 2010, showing an overall upw"
+   },
+   "readmeRmd": {
+    "text": "---\noutput: github_document\n---\n\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n```{r, include = FALSE}\nknitr::opts_chunk$set(\n  collapse = TRUE,\n  comment = \"#>\",\n  fig.path = \"man/figures/README-\",\n  out.width = \"100%\"\n)\n```\n\n# ggtime <a href=\"https://pkg.mitchelloharawild.com/ggtime/\"><img src=\"man/figures/logo.svg\" align=\"right\" height=\"139\" alt=\"ggtime website\" /></a>\n\n```{=html}\n<!-- badges: start -->\n[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)\n[![CRAN status](https://www.r-pkg.org/badges/version/ggtime)](https://CRAN.R-project.org/package=ggtime)\n[![R-CMD-check](https://github.com/mitchelloharawild/ggtime/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/ggtime/actions/workflows/R-CMD-check.yaml)\n<!-- badges: end -->\n```\n\nThe ggtime package extends the capabilities of 'ggplot2' by providing\ngrammatical elements and plot helpers designed for visualizing time series\npatterns. These functions use calendar structures implemented in the mixtime\npackage to help explore common time series patterns including trend,\nseasonality, cycles, and holidays.\n\n```{r teaser}\n#| echo: false\n#| fig-alt: >\n#|   Overview of the ggtime grammar of temporal graphics. Temporal\n#|   semantics (granularity, calendar, time zone, and cyclical time) feed\n#|   the time column of the data, which passes through composable scale,\n#|   geom, and coord layers. This gives semantic validity for DST\n#|   transitions, cycle contiguity, and granularity alignment, and\n#|   interoperability with uncertainty, facets, and other geometries.\nknitr::include_graphics(\"man/figures/teaser.svg\")\n```\n\nThe plot helper functions make use of the tsibble data format in order to\nquickly and easily produce common time series plots. These plots can also be\nconstructed with the underlying grammar elements, which allows greater\nflexibility in producing custom time series visualisations. The examples\nbelow cover both: plot helpers first, then the grammar elements they're\nbuilt from.\n\n## Installation\n\nYou can install the **stable** version from\n[CRAN](https://cran.r-project.org/package=ggtime):\n\n``` r\ninstall.packages(\"ggtime\")\n```\n\nYou can install the development version of ggtime from [GitHub](https://github.com/) with:\n\n```r\n# install.packages(\"remotes\")\nremotes::install_github(\"mitchelloharawild/ggtime\")\n```\n\n## Plot helpers\n\nPlot helper functions turn a tsibble into a complete time series graphic in\none call, such as a time plot or a seasonal plot. They're quick to use, but\nonly offer as much customisation as their arguments allow.\n\nThe simplest time series visualisation is the time plot, which shows time\ncontinuously on the x-axis with the measured variable on the y-axis. This is\nuseful for identifying patterns that persist over a long period of time,\nsuch as trends and seasonality. `autoplot()` creates a time plot directly\nfrom a tsibble.\n\n```{r timeplot}\n#| warning: false\n#| message: false\n#| fig-alt: >\n#|   Line chart of quarterly Australian beer production from 1956 to 2010,\n#|   showing an overall upward trend to the mid-1970s followed by a gradual\n#|   decline, with a strong recurring seasonal pattern each year.\nlibrary(ggtime)\nlibrary(ggplot2)\nlibrary(tsibble)\nlibrary(dplyr)\n\ntsibbledata::aus_production |>\n  autoplot(Beer)\n```\n\nTo see the shape of the annual seasonal pattern, it's more useful to show\ntime cyclically on the x-axis, making it easier to identify the peaks,\ntroughs, and overall shape of the seasonality. `gg_season()` creates this\nseasonal plot from a tsibble.\n\n```{r seasonplot}\n#| fig-alt: >\n#|   Seasonal plot of quarterly Australian beer production, with one line\n#|   per year overlaid across the four quarters, showing that production is\n#|   consistently highest in the fourth quarter and lowest in the second.\ntsibbledata::aus_production |>\n  gg_season(Beer)\n```\n\nggtime includes several other plot helpers for exploring and diagnosing time\nseries. `gg_subseries()` and `gg_lag()` show seasonal changes over time and\nrelationships with past values; `gg_arma()` and `gg_irf()` plot\ncharacteristic ARMA roots and impulse response functions; and\n`gg_tsdisplay()`/`gg_tsresiduals()` combine several of these into a single\nensemble for exploring a series or diagnosing a model's residuals.\n`autoplot()`/`autolayer()` extend beyond tsibbles too, dispatching on the\nmodel output from the fable/feasts ecosystem to plot forecasts and their\nprediction intervals (`fbl_ts`), the components of a decomposition\n(`dcmp_ts`), and auto-/cross-correlation results (`tbl_cf`).\n\n## Grammar extensions\n\nFor full control over a time series plot's appearance, ggtime's grammar\nextensions add time-aware geoms, scales, and coordinate systems that behave\nlike any other ggplot2 component. Use them to combine layers, apply your own\nthemes and colour scales, and build visualisations the plot helpers don't\ncover.\n\n`geom_time_line()` is a time-aware extension of `ggplot2::geom_line()` that\nkeeps a line's slope an accurate reflection of the rate of change, even\nacross timezone changes, gaps, and duplicated time points.\n\n```{r geomtimeline}\n#| fig-alt: >\n#|   The same quarterly Australian beer production series drawn with\n#|   geom_time_line() as a steelblue line, showing the same rise and\n#|   later decline in trend and recurring seasonal pattern as the\n#|   previous plot.\ntsibbledata::aus_production |>\n  ggplot(aes(x = Quarter, y = Beer)) +\n  geom_time_line(colour = \"steelblue\")\n```\n\n`scale_x_mixtime()` is the position scale behind every mixtime time axis,\napplied automatically whenever a `mixtime` vector is mapped to a plot. It\nmaps time points of different granularities onto one shared axis, as shown\nbelow with quarterly and annual Beer production drawn together, and takes\ncalendrical durations for breaks (`time_breaks`) and calendar-aware format\nstrings for labels (`time_labels`).\n\n```{r scalemixtime}\n#| fig-alt: >\n#|   Quarterly Australian beer production drawn alongside its annual\n#|   average on one shared time axis, with the smoother annual line\n#|   tracking through the middle of the noisier quarterly line.\naus_beer <- tsibbledata::aus_production |>\n  as_tibble() |>\n  transmute(Quarter = mixtime::yearquarter(as.Date(Quarter)), Beer)\n\naus_beer_annual <- aus_beer |>\n  group_by(Quarter = mixtime::year(Quarter)) |>\n  summarise(Beer = mean(Beer), .groups = \"drop\")\n\nbind_rows(\n  quarterly = aus_beer,\n  annual = aus_beer_annual,\n  .id = \"granularity\"\n) |>\n  ggplot(aes(Quarter, Beer, colour = granularity)) +\n  geom_time_line() +\n  scale_x_mixtime(time_breaks = mixtime::years(10L))\n```\n\n`coord_loop()` loops the time axis around a calendrical period, so a\ncontinuous time axis can be compared cyclically instead of being discretised\ninto a seasonal factor. Looping the time plot yearly reveals the same\nseasonal shape as the seasonal plot above, built entirely from grammar.\n\n```{r coordloop}\n#| fig-alt: >\n#|   The quarterly Beer production series looped yearly with coord_loop(),\n#|   overlaying every year's four quarters on a shared axis and showing\n#|   that production peaks in the fourth quarter and troughs in the\n#|   second, matching the seasonal plot above.\naus_beer |>\n  ggplot(aes(x = Quarter, y = Beer)) +\n  geom_time_line(colour = \"steelblue\") +\n  coord_loop(time_loops = mixtime::years(1L))\n```\n\n`coord_calendar()` arranges time into a calendar-like grid of rows and\ncolumns, useful for visualising events over short intervals within a long\ntime span, such as holidays. Arranging hourly pedestrian counts into a\nweekly calendar reveals a surge in activity at one sensor during the\nAustralian Open in late January.\n\n```{r coordcalendar}\n#| fig-alt: >\n#|   Hourly pedestrian counts for three Melbourne sensors arranged into a\n#|   weekly calendar grid for January 2015, with a clear surge at\n#|   Birrarung Marr during the Australian Open in the row spanning 19 to\n#|   25 January, while the other sensors keep a steady daily commuting\n#|   pattern.\ntsibble::pedestrian |>\n  mutate(Time = mixtime::datetime(Date_Time)) |>\n  filter(Time < mixtime::datetime(\"2015-02-01 00:00:00\")) |>\n  ggplot(aes(x = Time, y = Count, colour = Sensor)) +\n  geom_line() +\n  coord_calendar(rows = mixtime::weeks(1L), cols = NULL) +\n  theme(legend.position = \"bottom\")\n```\n"
+   },
+   "root": {
+    "entries": [
+     {
+      "name": ".Rbuildignore",
+      "object": {
+       "byteSize": 210
+      },
+      "oid": "4bb8a4896ed0df94215533dd71dd9a4d3498ce73",
+      "type": "blob"
+     },
+     {
+      "name": ".github",
+      "object": {},
+      "oid": "699c9595e6f207c547a7c45e90d7ccc18b20fb0d",
+      "type": "tree"
+     },
+     {
+      "name": ".gitignore",
+      "object": {
+       "byteSize": 151
+      },
+      "oid": "055aea921a9019c9ab4d0a1eddf90d1d077ab03f",
+      "type": "blob"
+     },
+     {
+      "name": ".vscode",
+      "object": {},
+      "oid": "f8a255ccc7dacd069e78e27322848d92f7617acb",
+      "type": "tree"
+     },
+     {
+      "name": "DESCRIPTION",
+      "object": {
+       "byteSize": 2174
+      },
+      "oid": "7540929317abe0622acf578c62f333a1e1cfa225",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE.md",
+      "object": {
+       "byteSize": 34904
+      },
+      "oid": "175443ce8855883fcbf0122a6bfba12ac4cfb49d",
+      "type": "blob"
+     },
+     {
+      "name": "NAMESPACE",
+      "object": {
+       "byteSize": 2423
+      },
+      "oid": "de4829d9443b6743b1fcc3ce3a3c4cfabae3c5af",
+      "type": "blob"
+     },
+     {
+      "name": "NEWS.md",
+      "object": {
+       "byteSize": 10406
+      },
+      "oid": "d92ad6127d87a4aaa94e3cc8ec1306fe9b8bf0fe",
+      "type": "blob"
+     },
+     {
+      "name": "R",
+      "object": {},
+      "oid": "c7bf91cf54f7755006b9e8c2a91440415afae455",
+      "type": "tree"
+     },
+     {
+      "name": "README.Rmd",
+      "object": {
+       "byteSize": 8370
+      },
+      "oid": "60a34dc9f1a5a366bd8a1c86aedbf1b806c3543b",
+      "type": "blob"
+     },
+     {
+      "name": "README.md",
+      "object": {
+       "byteSize": 8243
+      },
+      "oid": "5013e6eae08d775e9985b752690d9be2c9dff591",
+      "type": "blob"
+     },
+     {
+      "name": "_pkgdown.yml",
+      "object": {
+       "byteSize": 2167
+      },
+      "oid": "83a8e6b8374954f606a4c2116606d7dc35a7320e",
+      "type": "blob"
+     },
+     {
+      "name": "air.toml",
+      "object": {
+       "byteSize": 0
+      },
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "type": "blob"
+     },
+     {
+      "name": "cran-comments.md",
+      "object": {
+       "byteSize": 1750
+      },
+      "oid": "768a84b7b3a067e6c6d35244d5e9753a0d969edf",
+      "type": "blob"
+     },
+     {
+      "name": "ggtime.Rproj",
+      "object": {
+       "byteSize": 462
+      },
+      "oid": "e9d16d4fefc95c672523514534d2e918d435c652",
+      "type": "blob"
+     },
+     {
+      "name": "hex",
+      "object": {},
+      "oid": "d8b9d91069ead319c2743095bfd24f1963804469",
+      "type": "tree"
+     },
+     {
+      "name": "man",
+      "object": {},
+      "oid": "a8bce345a695d883b78e15d35fe75fe8fa5b753f",
+      "type": "tree"
+     },
+     {
+      "name": "pkgdown",
+      "object": {},
+      "oid": "d4ae7f677fadadb1eea6b83483f065b2d2a90450",
+      "type": "tree"
+     },
+     {
+      "name": "tests",
+      "object": {},
+      "oid": "481ef1c54f6b46f630fbaa018cea8aeed0a8380b",
+      "type": "tree"
+     },
+     {
+      "name": "vignettes",
+      "object": {},
+      "oid": "e0fe6fe7c1c09be724711725532d3789ba693354",
+      "type": "tree"
+     }
+    ]
+   }
+  },
+  "mitchelloharawild/grafts": {
+   "defaultBranchRef": {
+    "name": "main",
+    "target": {
+     "committedDate": "2026-11-05T10:55:56Z"
+    }
+   },
+   "desc": {
+    "text": "Package: grafts\nTitle: Graph Forecasts for Time Series\nVersion: 0.0.0.9000\nAuthors@R: \n    person(\"Mitchell\", \"O'Hara-Wild\", , \"maintainer@example.org\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0001-6729-7695\"))\nDescription: Interactive exploration of graph-temporal data, such as\n    hierarchical and grouped time series, and their forecasts. The series\n    graph and the graph of key combinations are drawn in a browser app,\n    beside plots of the series reached and their forecasts from a fable.\nLicense: MIT + file LICENSE\nURL: https://pkg.mitchelloharawild.com/grafts/,\n    https://github.com/mitchelloharawild/grafts\nBugReports: https://github.com/mitchelloharawild/grafts/issues\nImports: \n    cli,\n    fabletools,\n    htmltools,\n    htmlwidgets,\n    httpuv,\n    jsonlite,\n    later,\n    lubridate,\n    plumber2,\n    purrr,\n    rlang,\n    stats,\n    tsibble,\n    utils,\n    vctrs\nSuggests: \n    callr,\n    fable,\n    fiery,\n    knitr,\n    pkgload,\n    shiny,\n    testthat (>= 3.0.0),\n    withr\nConfig/testthat/edition: 3\nEncoding: UTF-8\nLanguage: en-GB\nRoxygen: list(markdown = TRUE)\nConfig/roxygen2/version: 8.1.1\n"
+   },
+   "figures": {
+    "entries": [
+     {
+      "name": "app.png",
+      "object": {
+       "byteSize": 125844
+      },
+      "oid": "f775f2c6d3671948ef16278a3b5afc5247aad014",
+      "type": "blob"
+     },
+     {
+      "name": "logo.svg",
+      "object": {
+       "byteSize": 72373
+      },
+      "oid": "8c8e071fc36165a3bfcfade9656fa6d5fcb6e860",
+      "type": "blob"
+     }
+    ]
+   },
+   "hex": {
+    "entries": [
+     {
+      "name": "grafts-icon.png",
+      "object": {
+       "byteSize": 16879
+      },
+      "oid": "b77dd3dc4b4ef51687625201d52c9d9e0e74ef55",
+      "type": "blob"
+     },
+     {
+      "name": "grafts.pdf",
+      "object": {
+       "byteSize": 72677
+      },
+      "oid": "2e58a8fe35eb3fa50e04984e09e9b18368ee82b9",
+      "type": "blob"
+     },
+     {
+      "name": "grafts.png",
+      "object": {
+       "byteSize": 120168
+      },
+      "oid": "2a042df65bbd9689adc38ec95f1b06fe7e712561",
+      "type": "blob"
+     },
+     {
+      "name": "grafts.svg",
+      "object": {
+       "byteSize": 72373
+      },
+      "oid": "8c8e071fc36165a3bfcfade9656fa6d5fcb6e860",
+      "type": "blob"
+     },
+     {
+      "name": "src.R",
+      "object": {
+       "byteSize": 13418
+      },
+      "oid": "ed6bde4749f73692ff0b2857aa70e9873d207e5d",
+      "type": "blob"
+     },
+     {
+      "name": "trunk.svg",
+      "object": {
+       "byteSize": 17619
+      },
+      "oid": "eac17e39713f278466b190a07cce90bec04d7738",
+      "type": "blob"
+     }
+    ]
+   },
+   "nameWithOwner": "mitchelloharawild/grafts",
+   "pkgdown": {
+    "text": "url: https://pkg.mitchelloharawild.com/grafts/\ntemplate:\n  bootstrap: 5\n\ndevelopment:\n  mode: auto\n\nauthors:\n  Mitchell O'Hara-Wild:\n    href: https://mitchelloharawild.com\n\nreference:\n- title: \"Exploration\"\n  desc: \"Interactive exploration of aggregated time series and their forecasts\"\n  contents:\n  - grafts\n  - grafts_options\n- title: \"Serving\"\n  desc: \"The explorer on a server, sending each series when it is drawn\"\n  contents:\n  - grafts_api\n- title: \"Embedding\"\n  desc: \"The explorer on static web pages, with no R process behind it\"\n  contents:\n  - grafts_save\n- title: \"Shiny\"\n  desc: \"The explorer in a Shiny app, reporting what it shows and steered by the server\"\n  contents:\n  - grafts-shiny\n  - grafts-proxy\n"
+   },
+   "pkgdown2": null,
+   "readme": {
+    "text": "\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# grafts <a href=\"https://pkg.mitchelloharawild.com/grafts/\"><img src=\"man/figures/logo.svg\" align=\"right\" height=\"139\" alt=\"grafts website\" /></a>\n\n<!-- badges: start -->\n\n[![Lifecycle:\nexperimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)\n[![R-CMD-check](https://github.com/mitchelloharawild/grafts/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/grafts/actions/workflows/R-CMD-check.yaml)\n<!-- badges: end -->\n\ngrafts (**gra**ph **f**orecasts for **t**ime **s**eries) is an\ninteractive browser app for exploring aggregated time series, such as\nhierarchical, grouped and nested series, and their forecasts.\n\n<figure>\n<img src=\"man/figures/app.png\" alt=\"The grafts explorer app\" />\n<figcaption aria-hidden=\"true\">The grafts explorer app</figcaption>\n</figure>\n\n## Installation\n\nYou can install the development version of grafts from\n[GitHub](https://github.com/mitchelloharawild/grafts) with:\n\n``` r\n# install.packages(\"pak\")\npak::pak(\"mitchelloharawild/grafts\")\n```\n\n## Usage\n\ngrafts explores time series stored in a\n[tsibble](https://tsibble.tidyverts.org/) whose keys have been\naggregated with `aggregate_key()`. Any structure of keys works, whether\nhierarchical (`State / Region`), grouped (`Purpose * State`) or a mix of\nboth.\n\n``` r\nlibrary(grafts)\nlibrary(fable)\n\ntourism_agg <- aggregate_key(\n  tsibble::tourism, Purpose * (State / Region), Trips = sum(Trips)\n)\ngrafts(tourism_agg)\n```\n\n`grafts()` makes an explorer, which opens in the viewer or a browser\nwhen printed in the console. The data stays in R, which serves each\nseries only when it is drawn, so large collections of series open\nquickly. Like a Shiny app, the console waits while the explorer is open:\npress Ctrl+C (or Esc in RStudio and Positron) to stop it.\n\nTo also explore forecasts, pass a [fable](https://fable.tidyverts.org/)\nof forecasts for those series to `forecasts`. Each model’s forecasts and\nintervals are drawn after the data.\n\n``` r\ntourism_fc <- tourism_agg |>\n  model(ets = ETS(Trips), snaive = SNAIVE(Trips)) |>\n  forecast(h = \"2 years\")\ngrafts(tourism_agg, forecasts = tourism_fc)\n```\n\n## Exploring\n\nThe explorer starts from the total of all series. Its left side shows\nthe **series graph**, where each node is a series and its children sum\nto it. Clicking a node lists the ways it can be split, such as by\n`Purpose` or `State`, and choosing one adds those disaggregates to the\ngraph. Below it, the **dimension graph** shows the structure of keys and\nhighlights where the explorer is.\n\nThe right side plots the series being explored above its disaggregates,\nwhich can be shown as small multiples, overlaid, stacked (to see what\neach contributes to the total) or as seasonal plots. Clicking a time\nplot focuses that series, and hovering a node highlights its series\nwherever it is plotted. Right-clicking a node co"
+   },
+   "readmeRmd": {
+    "text": "---\noutput: github_document\n---\n\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n```{r, include = FALSE}\nknitr::opts_chunk$set(\n  collapse = TRUE,\n  comment = \"#>\",\n  fig.path = \"man/figures/README-\",\n  out.width = \"100%\"\n)\n```\n\n# grafts <a href=\"https://pkg.mitchelloharawild.com/grafts/\"><img src=\"man/figures/logo.svg\" align=\"right\" height=\"139\" alt=\"grafts website\" /></a>\n\n<!-- badges: start -->\n[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)\n[![R-CMD-check](https://github.com/mitchelloharawild/grafts/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/grafts/actions/workflows/R-CMD-check.yaml)\n<!-- badges: end -->\n\ngrafts (**gra**ph **f**orecasts for **t**ime **s**eries) is an interactive\nbrowser app for exploring aggregated time series, such as hierarchical,\ngrouped and nested series, and their forecasts.\n\n![The grafts explorer app](man/figures/app.png)\n\n## Installation\n\nYou can install the development version of grafts from\n[GitHub](https://github.com/mitchelloharawild/grafts) with:\n\n``` r\n# install.packages(\"pak\")\npak::pak(\"mitchelloharawild/grafts\")\n```\n\n## Usage\n\ngrafts explores time series stored in a [tsibble](https://tsibble.tidyverts.org/)\nwhose keys have been aggregated with `aggregate_key()`. Any structure of keys\nworks, whether hierarchical (`State / Region`), grouped (`Purpose * State`) or a\nmix of both.\n\n```{r example, eval = FALSE}\nlibrary(grafts)\nlibrary(fable)\n\ntourism_agg <- aggregate_key(\n  tsibble::tourism, Purpose * (State / Region), Trips = sum(Trips)\n)\ngrafts(tourism_agg)\n```\n\n`grafts()` launches the app, which opens in the viewer or a browser when\nprinted in the console. The data stays in R, which serves each series only when\nit is drawn, so large collections of series open quickly. Like a Shiny app, the\nconsole waits while the explorer is open: press Ctrl+C (or Esc in RStudio and\nPositron) to stop it.\n\nTo also explore forecasts, pass a [fable](https://fable.tidyverts.org/) of\nforecasts for those series to `forecasts`. Each model's forecasts and intervals\nare drawn after the data.\n\n```{r forecasts, eval = FALSE}\ntourism_fc <- tourism_agg |>\n  model(ets = ETS(Trips), snaive = SNAIVE(Trips)) |>\n  forecast(h = \"2 years\")\ngrafts(tourism_agg, forecasts = tourism_fc)\n```\n\n## Exploring\n\nThe explorer starts from the total of all series. Its left side shows the\n**series graph**, where each node is a series and its children sum to it.\nClicking a node lists the ways it can be split, such as by `Purpose` or\n`State`, and choosing one adds those disaggregates to the graph. Below it, the\n**dimension graph** shows the structure of keys and highlights where the\nexplorer is.\n\nThe right side plots the series being explored above its disaggregates, which\ncan be shown as small multiples, overlaid, stacked (to see what each\ncontributes to the total) or as seasonal plots. Clicking a time plot focuses\nthat series, and hovering a node highlights its series wherever it is plotted.\nRight-clicking a node collapses its children, and shift-clicking pins it so\nseries from different parts of the graph can be compared side by side.\n\n## Deploying\n\nTo serve the explorer from a server, add it to a plumber2 api with\n`grafts_api()`, which takes an explorer from `grafts()`. In a plumber2 file, such as for\nPosit Connect:\n\n```{r deploy-file, eval = FALSE}\n#* @plumber\nfunction(api) {\n  grafts_api(api, grafts(readRDS(\"tourism_agg.rds\")))\n}\n```\n\nIn Docker, listen on all interfaces:\n\n```{r deploy-docker, eval = FALSE}\nreadRDS(\"tourism_agg.rds\") |>\n  grafts() |>\n  grafts_serve(host = \"0.0.0.0\")\n```\n\nResponses are cached privately and revalidated, `api/health` answers load\nbalancers, and the page's links are relative, so the app works behind a proxy\nthat mounts it under a path prefix. `grafts_serve()` listens on port 8000 (or\n`GRAFTS_PORT`/`PORT`), and has no sign-in, so keep anything private behind an\nauthenticating proxy.\n\nSeveral explorers can share one api by giving each a `path`, such as\n`grafts_api(api, grafts(tourism_agg), path = \"/tourism/\")`.\n\n## Shiny\n\n`graftsOutput()` and `renderGrafts()` put an explorer in a Shiny app. Small data\nare written into the page, and large data stay in R, which serves each series\nthrough the session as it is drawn.\n\nThe explorer tells the app what it shows, through inputs named after its\noutput: `input$ts_focus` is the focused series (a one-row data frame of its\nkeys), and `ts_children`, `ts_pinned`, `ts_split`, `ts_view`, `ts_set`,\n`ts_theme` and `ts_measure` follow the rest. `graftsProxy()` steers it from the\nserver, and `grafts_update()` replaces its data without starting over: when the\nnew data have the same series, the graph, focus, pins and views stay as they\nwere.\n\n```{r shiny, eval = FALSE}\nserver <- function(input, output, session) {\n  output$ts <- renderGrafts(grafts(tourism_agg))\n\n  observeEvent(input$ts_focus, {\n    print(input$ts_focus)  # e.g. State = \"Victoria\", Region = NA\n  })\n  observeEvent(input$show_nsw, {\n    graftsProxy(\"ts\") |> grafts_focus(list(State = \"New South Wales\"))\n  })\n  observeEvent(input$refresh, {\n    graftsProxy(\"ts\") |> grafts_update(grafts(latest_data()))\n  })\n}\n```\n\n## Embedding\n\nSmall collections of series can be explored without R, on a static web page\nsuch as a pkgdown site, a blog or GitHub Pages. An explorer from `grafts()`\nin an R Markdown or Quarto chunk, or in Shiny with `renderGrafts()`, is written\ninto the page with every series, and a page can hold several explorers.\n`grafts_save()` writes one to a single HTML file.\n\n```{r embed, eval = FALSE}\ntourism <- grafts(tourism_agg, forecasts = tourism_fc,\n                  options = grafts_options(height = 600))\ntourism  # in a chunk\ngrafts_save(tourism, \"tourism.html\")\n```\n\n`grafts_options()` chooses the views offered, the starting view and theme, and\nwhether visitors' choices persist, wherever the explorer goes.\nWhether series add up to their parents is detected, hiding the Stacked view and\nshare scales for means.\n\n```{r options, eval = FALSE}\ngrafts(tourism_agg, options = grafts_options(\n  views = c(\"grid\", \"season\"), theme = \"dark\", persist = FALSE\n))\n```\n\nEvery series is written into the page, so large collections are better served\nfrom R, in the console or with `grafts_api()`. Embedded explorers use the system's UI font, unless the\npage loads [Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3) as\nthe app does.\n"
+   },
+   "root": {
+    "entries": [
+     {
+      "name": ".Rbuildignore",
+      "object": {
+       "byteSize": 117
+      },
+      "oid": "468305ba4b43ed551a3d7e79a08da411232b85f3",
+      "type": "blob"
+     },
+     {
+      "name": ".github",
+      "object": {},
+      "oid": "6470f61e0d9f182c0580b9e3d20e0f4e5b7363fe",
+      "type": "tree"
+     },
+     {
+      "name": ".gitignore",
+      "object": {
+       "byteSize": 260
+      },
+      "oid": "a6b7ebb1af4a377b2cb3ebcc1091651d5b7b566d",
+      "type": "blob"
+     },
+     {
+      "name": "DESCRIPTION",
+      "object": {
+       "byteSize": 1146
+      },
+      "oid": "7377d97142933fc3e55d90702939f51227643a34",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE",
+      "object": {
+       "byteSize": 44
+      },
+      "oid": "a2c522ccc7ab5e1fe42ac84837162c03ecf72d79",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE.md",
+      "object": {
+       "byteSize": 1073
+      },
+      "oid": "9f9665482aaca087008a8d669e6883ae034beecf",
+      "type": "blob"
+     },
+     {
+      "name": "NAMESPACE",
+      "object": {
+       "byteSize": 774
+      },
+      "oid": "f4dc2acf2db8c21e46f3c34749e54d46d877e0b4",
+      "type": "blob"
+     },
+     {
+      "name": "NEWS.md",
+      "object": {
+       "byteSize": 2322
+      },
+      "oid": "5e1f8b547fb919e0cea0261c11b678e2864fe533",
+      "type": "blob"
+     },
+     {
+      "name": "R",
+      "object": {},
+      "oid": "5093eaf03ce32b3da00ab845ba20c6937dd6c7a0",
+      "type": "tree"
+     },
+     {
+      "name": "README.Rmd",
+      "object": {
+       "byteSize": 6523
+      },
+      "oid": "bbfa5eaf2b6b975760e3dcd03a5e860292eeecd4",
+      "type": "blob"
+     },
+     {
+      "name": "README.md",
+      "object": {
+       "byteSize": 6287
+      },
+      "oid": "1a34dba742131e34712ed471ac036fac2de055df",
+      "type": "blob"
+     },
+     {
+      "name": "_pkgdown.yml",
+      "object": {
+       "byteSize": 722
+      },
+      "oid": "b5ee9451a7b9d900d257741eddb49bd9007e4c1a",
+      "type": "blob"
+     },
+     {
+      "name": "grafts.Rproj",
+      "object": {
+       "byteSize": 340
+      },
+      "oid": "aaa62a52c81f7843ab9cacc692ef93b4d6a95a3a",
+      "type": "blob"
+     },
+     {
+      "name": "hex",
+      "object": {},
+      "oid": "5e0e5d0884431b76cf3202298ca3da658f8d6593",
+      "type": "tree"
+     },
+     {
+      "name": "inst",
+      "object": {},
+      "oid": "e0bcfa9cc9b5d53af3b68b5810f1dece8db7ce77",
+      "type": "tree"
+     },
+     {
+      "name": "man",
+      "object": {},
+      "oid": "725ddaea498e2614b38304508ef3ca21e9049632",
+      "type": "tree"
+     },
+     {
+      "name": "tests",
+      "object": {},
+      "oid": "c8b76a8fe6cd2a3f6ab9cac1d7d48166b691e9c5",
+      "type": "tree"
+     }
+    ]
+   }
+  },
+  "mitchelloharawild/hextile": {
+   "defaultBranchRef": {
+    "name": "main",
+    "target": {
+     "committedDate": "2026-06-03T12:51:02Z"
+    }
+   },
+   "desc": {
+    "text": "Package: hextile\nTitle: Generate Hex Sticker Tiling Graphics\nVersion: 0.1.0\nAuthors@R: \n    c(person(given = \"Mitchell\",\n             family = \"O'Hara-Wild\",\n             email = \"maintainer@example.org\",\n             role = c(\"aut\", \"cre\"),\n             comment = c(ORCID = \"0000-0001-6729-7695\")))\nDescription: Creates print-ready tiling graphics filled with a grid of\n    hexagons sized to the standard hex sticker dimensions (5.08 cm\n    circumdiameter). Useful for generating wallpapers or backgrounds for\n    hex sticker displays at any paper size and in any colour.\nLicense: MIT + file LICENSE\nURL: https://pkg.mitchelloharawild.com/hextile/, https://github.com/mitchelloharawild/hextile\nBugReports: https://github.com/mitchelloharawild/hextile/issues\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 8.0.0\nDepends:\n    R (>= 4.1.0)\nImports: \n    dplyr,\n    ggplot2,\n    purrr,\n    tidyr\n"
+   },
+   "figures": {
+    "entries": [
+     {
+      "name": "README-example-1.png",
+      "object": {
+       "byteSize": 12940
+      },
+      "oid": "1d622b8eff4628d9a9f24b6ff3461633671a683f",
+      "type": "blob"
+     },
+     {
+      "name": "laptop.jpg",
+      "object": {
+       "byteSize": 320714
+      },
+      "oid": "a485f69fa6e3c3c81be2d78316663281239c60d4",
+      "type": "blob"
+     }
+    ]
+   },
+   "hex": null,
+   "nameWithOwner": "mitchelloharawild/hextile",
+   "pkgdown": null,
+   "pkgdown2": null,
+   "readme": {
+    "text": "\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# hextile\n\n<!-- badges: start -->\n\n[![R-CMD-check](https://github.com/mitchelloharawild/hextile/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/hextile/actions/workflows/R-CMD-check.yaml)\n<!-- badges: end -->\n\nThe `hextile()` function generates print-ready hex tiling graphics, with\nhexagons sized exactly to the [standard hex sticker\ndimensions](https://sticker.how/) (5.08 cm tip-to-tip). Perfect for\nexactly positioning your hex sticker collection on your laptop lid,\nwallpaper, or wherever else you want to show off your hex stickers.\n\n<figure>\n<img src=\"man/figures/laptop.jpg\"\nalt=\"A laptop with a hextile skin, ready for hexagon stickers.\" />\n<figcaption aria-hidden=\"true\">A laptop with a hextile skin, ready for\nhexagon stickers.</figcaption>\n</figure>\n\n## Installation\n\n``` r\n# install.packages(\"pak\")\npak::pak(\"mitchelloharawild/hextile\")\n```\n\n## Usage\n\n`hextile()` fills a rectangular canvas with correctly-spaced hexagons\nand saves it directly to a file. The output format is inferred from the\nfile extension (`.pdf`, `.png`, `.svg`, etc.).\n\n``` r\nlibrary(hextile)\n\n# A3 landscape hex tile\n# Defaults to light grey, exactly like ggplot2::theme_grey()\nhextile(\n  # path      = \"hextile_a3.pdf\",\n  width_cm  = 42,\n  height_cm = 29.7\n)\n```\n\n<img src=\"man/figures/README-example-1.png\" alt=\"\" width=\"100%\" />\n\n## Printing\n\nFor printing, always export as PDF - it is a vector format that scales\nwithout quality loss and is universally accepted by print services.\n\n**Print to scale**\n\nFor the hexagons to be the correct size, the PDF must be printed at the\nexact same scale as the file.\n\n**Bleed areas**\n\nProfessional print services often require ‘bleed areas’ to account for\nslight misalignments in cutting. Ask your printer if they require bleed,\nand if so, how much - then add that to the output dimensions you pass to\n`hextile()`.\n\n``` r\nhextile(\n  path      = \"hextile_a4_bleed.pdf\",\n  width_cm  = 21.6,   # 210 mm + 3 mm each side\n  height_cm = 30.3    # 297 mm + 3 mm each side\n)\n```\n\nSubmit the file at this larger size and tell the printer that it\nincludes the 3mm bleed area and that the trim size is standard A4.\n\n**Print media**\n\nFor a laptop skin, it is important to choose a print medium that is\ndurable, has good colour reproduction, and can be cut to fit the laptop\nlid. A wear resistant vinyl sticker is ideal for this purpose, as it can\nbe easily applied and removed without damaging the laptop surface.\n"
+   },
+   "readmeRmd": {
+    "text": "---\noutput: github_document\n---\n\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n```{r, include = FALSE}\nknitr::opts_chunk$set(\n  collapse = TRUE,\n  comment = \"#>\",\n  fig.path = \"man/figures/README-\",\n  out.width = \"100%\"\n)\n```\n\n# hextile\n\n<!-- badges: start -->\n[![R-CMD-check](https://github.com/mitchelloharawild/hextile/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/hextile/actions/workflows/R-CMD-check.yaml)\n<!-- badges: end -->\n\nThe `hextile()` function generates print-ready hex tiling graphics, with hexagons sized exactly to the [standard hex sticker dimensions](https://sticker.how/) (5.08 cm tip-to-tip). Perfect for exactly positioning your hex sticker collection on your laptop lid, wallpaper, or wherever else you want to show off your hex stickers.\n\n![A laptop with a hextile skin, ready for hexagon stickers.](man/figures/laptop.jpg)\n\n## Installation\n\n```r\n# install.packages(\"pak\")\npak::pak(\"mitchelloharawild/hextile\")\n```\n\n## Usage\n\n`hextile()` fills a rectangular canvas with correctly-spaced hexagons and saves it directly to a file. The output format is inferred from the file extension (`.pdf`, `.png`, `.svg`, etc.).\n\n```{r example}\nlibrary(hextile)\n\n# A3 landscape hex tile\n# Defaults to light grey, exactly like ggplot2::theme_grey()\nhextile(\n  # path      = \"hextile_a3.pdf\",\n  width_cm  = 42,\n  height_cm = 29.7\n)\n```\n\n## Printing\n\nFor printing, always export as PDF - it is a vector format that scales without quality loss and is universally accepted by print services.\n\n**Print to scale**\n\nFor the hexagons to be the correct size, the PDF must be printed at the exact same scale as the file.\n\n**Bleed areas**\n\nProfessional print services often require 'bleed areas' to account for slight misalignments in cutting. Ask your printer if they require bleed, and if so, how much - then add that to the output dimensions you pass to `hextile()`.\n\n```{r bleed-example, eval = FALSE}\nhextile(\n  path      = \"hextile_a4_bleed.pdf\",\n  width_cm  = 21.6,   # 210 mm + 3 mm each side\n  height_cm = 30.3    # 297 mm + 3 mm each side\n)\n```\n\nSubmit the file at this larger size and tell the printer that it includes the 3mm bleed area and that the trim size is standard A4.\n\n**Print media**\n\nFor a laptop skin, it is important to choose a print medium that is durable, has good colour reproduction, and can be cut to fit the laptop lid. A wear resistant vinyl sticker is ideal for this purpose, as it can be easily applied and removed without damaging the laptop surface."
+   },
+   "root": {
+    "entries": [
+     {
+      "name": ".Rbuildignore",
+      "object": {
+       "byteSize": 61
+      },
+      "oid": "b7ab7a8687dfe31e303d991afb9e577b7df6c099",
+      "type": "blob"
+     },
+     {
+      "name": ".github",
+      "object": {},
+      "oid": "57b71cbc2203473431487b80af8f4f1fc08d4180",
+      "type": "tree"
+     },
+     {
+      "name": ".gitignore",
+      "object": {
+       "byteSize": 12
+      },
+      "oid": "cd67eac6691ca75ea8d272e449c12b35e8b13b14",
+      "type": "blob"
+     },
+     {
+      "name": "DESCRIPTION",
+      "object": {
+       "byteSize": 910
+      },
+      "oid": "172720467b55ca953c87a3fdcecc39dd32c1ef85",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE",
+      "object": {
+       "byteSize": 45
+      },
+      "oid": "128773bb6ebba976255c4520fb71f90bc66952a0",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE.md",
+      "object": {
+       "byteSize": 1074
+      },
+      "oid": "eda73ad7eed9d0b9e75fb318e9f0afe187f401f7",
+      "type": "blob"
+     },
+     {
+      "name": "NAMESPACE",
+      "object": {
+       "byteSize": 503
+      },
+      "oid": "1b648fd187c49d24a531de319e8ecf61daa2f734",
+      "type": "blob"
+     },
+     {
+      "name": "NEWS.md",
+      "object": {
+       "byteSize": 168
+      },
+      "oid": "ea30473ae746fb33784a86a3b06b25060cfa555c",
+      "type": "blob"
+     },
+     {
+      "name": "R",
+      "object": {},
+      "oid": "9ae437587955658be6e9d7b5788215dee82e7088",
+      "type": "tree"
+     },
+     {
+      "name": "README.Rmd",
+      "object": {
+       "byteSize": 2548
+      },
+      "oid": "4217ca970b065dc80077bc0178a48ad813caa379",
+      "type": "blob"
+     },
+     {
+      "name": "README.md",
+      "object": {
+       "byteSize": 2542
+      },
+      "oid": "0241dc9ec436cc661ec341c31cf5814ad588055c",
+      "type": "blob"
+     },
+     {
+      "name": "man",
+      "object": {},
+      "oid": "94af5fbbb2dd281f92e679c70488938e17288056",
+      "type": "tree"
+     }
+    ]
+   }
+  },
+  "mitchelloharawild/vitae": {
+   "defaultBranchRef": {
+    "name": "main",
+    "target": {
+     "committedDate": "2026-08-20T15:11:20Z"
+    }
+   },
+   "desc": {
+    "text": "Package: vitae\nTitle: Curriculum Vitae for R Markdown\nVersion: 0.7.0\nAuthors@R: c(\n  person(\"Mitchell\", \"O'Hara-Wild\", role=c(\"aut\", \"cre\"), email = \"maintainer@example.org\", comment=c(ORCID = \"0000-0001-6729-7695\")),\n  person(\"Rob\", \"Hyndman\", email=\"maintainer@example.org\", role=c(\"aut\"), comment = c(ORCID = \"0000-0002-2140-5352\")),\n  person(\"Yihui\", \"Xie\", role = c(\"ctb\"), comment = c(ORCID = \"0000-0003-0645-5666\")),\n  person(\"Albert\", \"Krewinkel\", role = c(\"cph\"), comment = c(\"Multiple bibliographies lua filter\")),\n  person(\"JooYoung\", \"Seo\", role=\"ctb\", comment = c(ORCID = \"0000-0002-4064-6012\")),\n  person(\"Isabelle\", \"Greco\", role=\"ctb\", comment = c(ORCID = \"0000-0003-1604-6639\")))\nDescription: Provides templates and functions to simplify the production and maintenance of curriculum vitae.\nDepends:\n    R (>= 3.5.0)\nImports:\n    rlang,\n    glue,\n    dplyr,\n    rmarkdown (>= 2.2),\n    knitr,\n    xfun,\n    yaml,\n    tibble,\n    vctrs (>= 0.3.3),\n    pillar,\n    jsonlite\nSuggests:\n    covr,\n    testthat,\n    stringr,\n    htmltools\nSystemRequirements: pandoc (>= 2.7) - http://pandoc.org\nLicense: GPL (>= 3)\nEncoding: UTF-8\nBugReports: https://github.com/mitchelloharawild/vitae/issues\nURL: https://pkg.mitchelloharawild.com/vitae/, https://github.com/mitchelloharawild/vitae\nRoxygen: list(markdown = TRUE, roclets=c('rd', 'collate', 'namespace'))\nVignetteBuilder: knitr\nConfig/roxygen2/version: 8.0.0\n"
+   },
+   "figures": {
+    "entries": [
+     {
+      "name": "education.png",
+      "object": {
+       "byteSize": 11765
+      },
+      "oid": "070f0f18f3e8f2d664e42bf389beaaa889af6627",
+      "type": "blob"
+     },
+     {
+      "name": "freecodecamp.jpg",
+      "object": {
+       "byteSize": 54484
+      },
+      "oid": "0fa9d282a283d4bb0706882c47d0bbc75464ce0c",
+      "type": "blob"
+     },
+     {
+      "name": "logo.png",
+      "object": {
+       "byteSize": 2944
+      },
+      "oid": "d44d319b87ddf7069f2b9a3e5bba03dc10de6997",
+      "type": "blob"
+     },
+     {
+      "name": "preview-awesomecv.png",
+      "object": {
+       "byteSize": 56525
+      },
+      "oid": "451002c71b90e07720cb92a724d3364c19d8ac71",
+      "type": "blob"
+     },
+     {
+      "name": "preview-hyndman.png",
+      "object": {
+       "byteSize": 52368
+      },
+      "oid": "2967de25389459fca1aaf2059873c6ff5c53c8d8",
+      "type": "blob"
+     },
+     {
+      "name": "preview-latexcv.png",
+      "object": {
+       "byteSize": 56111
+      },
+      "oid": "df31883154d9d82d4f0adfebd7a1d12259bcd9ee",
+      "type": "blob"
+     },
+     {
+      "name": "preview-markdowncv.png",
+      "object": {
+       "byteSize": 84490
+      },
+      "oid": "39ff395923c3464dac2c58cf055a9b0f38c62a01",
+      "type": "blob"
+     },
+     {
+      "name": "preview-moderncv.png",
+      "object": {
+       "byteSize": 66475
+      },
+      "oid": "5389bfd7972b93204cb2130b65b397e45df9a48a",
+      "type": "blob"
+     },
+     {
+      "name": "preview-twentyseconds.png",
+      "object": {
+       "byteSize": 99467
+      },
+      "oid": "6f03fd3499b6792b5c29e287f23ee66434168493",
+      "type": "blob"
+     },
+     {
+      "name": "template_gui.png",
+      "object": {
+       "byteSize": 50754
+      },
+      "oid": "efd573fb6e000daecd4a9fe5d8b632470f504f55",
+      "type": "blob"
+     }
+    ]
+   },
+   "hex": {
+    "entries": [
+     {
+      "name": "vitae.ai",
+      "object": {
+       "byteSize": 80108
+      },
+      "oid": "ad3d982ec1f5113caf62e0a5a6d2a9ecdecc13d5",
+      "type": "blob"
+     },
+     {
+      "name": "vitae.png",
+      "object": {
+       "byteSize": 22228
+      },
+      "oid": "2ce379d5434cd49ddd0dc7bb0a690431dd1f287f",
+      "type": "blob"
+     },
+     {
+      "name": "vitae.svg",
+      "object": {
+       "byteSize": 7126
+      },
+      "oid": "9d8d83ca23532e03ad779b6374ac8eb8afabd547",
+      "type": "blob"
+     },
+     {
+      "name": "vitae_icon.png",
+      "object": {
+       "byteSize": 2944
+      },
+      "oid": "d44d319b87ddf7069f2b9a3e5bba03dc10de6997",
+      "type": "blob"
+     }
+    ]
+   },
+   "nameWithOwner": "mitchelloharawild/vitae",
+   "pkgdown": {
+    "text": "url: https://pkg.mitchelloharawild.com/vitae\n\ntemplate:\n  params:\n    bootswatch: cosmo\n  includes:\n    in_header: |\n      <!-- Privacy-friendly analytics by Plausible -->\n      <script async src=\"https://track.mitchelloharawild.com/js/pa-hMJNm4vrMJmtfgDWedFn0.js\"></script>\n      <script>\n        window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};\n        plausible.init()\n      </script>\n\ndevelopment:\n  mode: auto\n\nauthors:\n  Mitchell O'Hara-Wild:\n    href: http://mitchelloharawild.com\n  Rob Hyndman:\n    href: http://robjhyndman.com\n\nreference:\n- title: Templates\n  desc: >\n    CV templates made available in the vitae package.\n  contents:\n    - awesomecv\n    - hyndman\n    - latexcv\n    - markdowncv\n    - moderncv\n    - twentyseconds\n- title: Entries\n  desc: >\n    Include your experiencies, skills, achievements and publications with these functions.\n  contents:\n    - brief_entries\n    - detailed_entries\n    - bibliography_entries\n"
+   },
+   "pkgdown2": null,
+   "readme": {
+    "text": "\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# vitae <img src=\"man/figures/logo.png\" align=\"right\" />\n\n*/ˈviːteɪ/*\n\n<!-- badges: start -->\n\n[![CRAN\nstatus](https://www.r-pkg.org/badges/version/vitae)](https://cran.r-project.org/package=vitae)\n[![R check\nstatus](https://github.com/mitchelloharawild/vitae/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/vitae/actions/workflows/R-CMD-check.yaml)\n[![Lifecycle:\nsuperseded](https://img.shields.io/badge/lifecycle-superseded-blue.svg)](https://lifecycle.r-lib.org/articles/stages.html#superseded)\n[![Downloads](https://cranlogs.r-pkg.org/badges/vitae)](https://cran.r-project.org/package=vitae)\n<!-- badges: end -->\n\n> [!IMPORTANT]\n> The *vitae* package is superseded in favour of [Quarto vitae templates](https://github.com/quarto-vitae). The vitae R package will continue to be maintained to fix upstream breaking changes.\n>\n> The Quarto templates allow for CV entries to be specified using any programming language that produces tables (R, Python, Julia, ...)\n> \n> If you're starting a new CV, we recommend using the Quarto vitae templates instead.\n\n## Templates and tools for making a Résumé/CV\n\nThe *vitae* package makes creating and maintaining a Résumé or CV with R\nMarkdown simple. It provides a collection of LaTeX and HTML templates,\nwith helpful functions to add content to the documents.\n\n## Installation\n\nYou can install the **release** version from CRAN.\n\n``` r\ninstall.packages('vitae')\n```\n\nYou can install the **development** version from\n[GitHub](https://github.com/mitchelloharawild/vitae).\n\n``` r\n# install.packages(\"remotes\")\nremotes::install_github(\"mitchelloharawild/vitae\")\n```\n\nThis package requires LaTeX to be installed on your computer. If you’re\nencountering issues, please check that LaTeX is installed. The [tinytex\npackage](https://github.com/rstudio/tinytex) makes it easy to setup\nLaTeX within R:\n\n``` r\ninstall.packages('tinytex')\ntinytex::install_tinytex()\n```\n\n## Getting started\n\nThe *vitae* package currently supports 6 popular CV templates. You can\nsee some previews of the available templates [below](#templates).\n\nIf you prefer a guided introduction in video form, check out [Bryan\nJenks](https://github.com/tallguyjenks)’\n[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) [tech\ntalk](https://youtu.be/cMlRAiQUdD8):\n\n[![](man/figures/freecodecamp.jpg)](https://youtu.be/cMlRAiQUdD8)\n\nCreating a new CV with `vitae` can be done using the RStudio R Markdown\ntemplate selector:\n\n![](man/figures/template_gui.png)\n\nThese templates leverage the strength of rmarkdown to include common\ninformation in the YAML header (name, position, social links…) and\nextended information in the main body. The main body of the CV is\nwritten using markdown, and allows for data-driven generation of entries\nusing the [`*_entries`\nfunctions](https://pkg.mitchelloharawild.com/vitae/reference/cv_entries.html).\nThis allows you to import your working history fr"
+   },
+   "readmeRmd": {
+    "text": "---\noutput: github_document\n---\n\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# vitae <img src=\"man/figures/logo.png\" align=\"right\" />\n*/ˈviːteɪ/*\n\n<!-- badges: start -->\n[![CRAN status](https://www.r-pkg.org/badges/version/vitae)](https://cran.r-project.org/package=vitae)\n[![R check status](https://github.com/mitchelloharawild/vitae/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/vitae/actions/workflows/R-CMD-check.yaml)\n[![Lifecycle: superseded](https://img.shields.io/badge/lifecycle-superseded-blue.svg)](https://lifecycle.r-lib.org/articles/stages.html#superseded)\n[![Downloads](https://cranlogs.r-pkg.org/badges/vitae)](https://cran.r-project.org/package=vitae)\n<!-- badges: end -->\n\n```{=markdown}\n> [!IMPORTANT]\n> The *vitae* package is superseded in favour of [Quarto vitae templates](https://github.com/quarto-vitae). The vitae R package will continue to be maintained to fix upstream breaking changes.\n>\n> The Quarto templates allow for CV entries to be specified using any programming language that produces tables (R, Python, Julia, ...)\n> \n> If you're starting a new CV, we recommend using the Quarto vitae templates instead.\n```\n\n## Templates and tools for making a Résumé/CV\n\n```{r list-previews, echo = FALSE}\ntemplate_preview <- list.files(file.path(\"man\", \"figures\"), pattern = \"^preview\", \n                       full.names = TRUE)\ntemplate_name <- stringr::str_match(basename(template_preview), \"preview-(.+?)\\\\.png\")[,2]\n```\nThe *vitae* package makes creating and maintaining a Résumé or CV with R Markdown simple. It provides a collection of LaTeX and HTML templates, with helpful functions to add content to the documents. \n\n## Installation\n\nYou can install the **release** version from CRAN.\n\n```{r cran-installation, eval = FALSE}\ninstall.packages('vitae')\n```\n\nYou can install the **development** version from\n[GitHub](https://github.com/mitchelloharawild/vitae).\n\n```{r gh-installation, eval = FALSE}\n# install.packages(\"remotes\")\nremotes::install_github(\"mitchelloharawild/vitae\")\n```\n\nThis package requires LaTeX to be installed on your computer. If you're encountering issues, please check that LaTeX is installed. The [tinytex package](https://github.com/rstudio/tinytex) makes it easy to setup LaTeX within R:\n\n```{r tinytex-installation, eval = FALSE}\ninstall.packages('tinytex')\ntinytex::install_tinytex()\n```\n\n## Getting started\n\nThe *vitae* package currently supports `r length(list.dirs(\"inst/rmarkdown/templates/\", recursive = FALSE))` popular CV templates. You can see some previews of the available templates [below](#templates).\n\nIf you prefer a guided introduction in video form, check out [Bryan Jenks](https://github.com/tallguyjenks)' [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) [tech talk](https://youtu.be/cMlRAiQUdD8):\n\n[![](man/figures/freecodecamp.jpg)](https://youtu.be/cMlRAiQUdD8)\n\nCreating a new CV with `vitae` can be done using the RStudio R Markdown template selector:\n\n![](man/figures/template_gui.png)\n\nThese templates leverage the strength of rmarkdown to include common information in the YAML header (name, position, social links...) and extended information in the main body. The main body of the CV is written using markdown, and allows for data-driven generation of entries using the [`*_entries` functions](https://pkg.mitchelloharawild.com/vitae/reference/cv_entries.html). This allows you to import your working history from other sources (such as ORCID, Google Scholar, or a maintained dataset), and include them programmatically into your CV.\n\n## Templates\n\nThere are currently `r length(template_name)` templates available in this package:\n\n```{r show-previews, echo = FALSE, results = \"asis\"}\npreview_url <- sprintf(\"https://pkg.mitchelloharawild.com/vitae/reference/%s.html\", template_name)\npreview_title <- sprintf(\"[**vitae::%s**](%s)\", template_name, preview_url)\npreview_image <- sprintf(\"[<img src=\\\"%s\\\" width=\\\"415\\\" alt=\\\"%s\\\" />](%s)\", template_preview, template_name, preview_url)\n\npreview_row <- (seq_along(preview_title)+1)%/%2\ntables <- lapply(split(seq_along(preview_title), preview_row), function(i){\n  colsize <- nchar(preview_image[i])\n  c(\n    paste0(\"| \", paste0(stringr::str_pad(preview_title[i], colsize, \"right\"), collapse = \" | \"), \" |\"),\n    paste0(\"|\", paste0(stringr::str_dup(\"-\", colsize+2), collapse = \"|\"), \"|\"),\n    paste0(\"| \", paste0(preview_image[i], collapse = \" | \"), \" |\"),\n    \"\"\n  )\n})\ncat(c(\"```{=markdown}\", unlist(tables), \"```\"), sep = \"\\n\")\n```\nExtending the package to add new templates is a somewhat simple process (details in the [creating vitae templates](https://pkg.mitchelloharawild.com/vitae/articles/extending.html) vignette).\n\n## Examples of using vitae\n\n- [Mitchell O'Hara-Wild](https://github.com/mitchelloharawild/CV)\n- [Rob Hyndman](https://github.com/robjhyndman/CV)\n- [Eric R. Scott](https://github.com/Aariq/curriculum-vitae)\n- [Nat Price](https://github.com/natbprice/cv)\n- [Sam Abbott](https://github.com/seabbs/cv) (automatic deployment!)\n- [JooYoung Seo](https://github.com/jooyoungseo/jy_CV) (printing multiple bibliographic entries according to a given csl file)\n- [Diogo M. Camacho](https://github.com/diogocamacho/CV)\n- [Han Zhang](https://github.com/HanZhang-psych/CV) (custom csl files)\n- [Bryan Jenks](https://github.com/tallguyjenks/CV)\n- [Lorena Abad](https://github.com/loreabad6/R-CV)\n- [Lampros Sp. Mouselimis](https://github.com/mlampros/My.CVitae) (using Github Actions and a docker image to programmatically generate the CV file)\n- [Adam Kirosingh](https://github.com/akirosingh/CV)\n- [Marco Lombardi](https://github.com/mlombardi6/awesome-template)\n- [Anthony Romero](https://github.com/ganthonyr/CV)\n- [André Calero Valdez](https://github.com/sumidu/acv) This version uses a database to manage the content and automatically updates the content once a week using Github actions. PDF is then added as a release after rendering. Also uses a forked version of the package to remove the trailing dot in brief entries.\n\nAdd your vitae to the list using a PR.\n\n---\n\nPlease note that the 'vitae' project is released with a [Contributor Code of Conduct](https://github.com/mitchelloharawild/vitae/blob/master/.github/CODE_OF_CONDUCT.md). By contributing to this project, you agree to abide by its terms.\n\nThe vitae project began as at [rOpenSci](https://ropensci.org/)'s [OzUnconf 2018](https://ozunconf18.ropensci.org/). A big thank you to rOpenSci and the event organisers for their work, which has played a big role in the formation of this package.\n"
+   },
+   "root": {
+    "entries": [
+     {
+      "name": ".Rbuildignore",
+      "object": {
+       "byteSize": 211
+      },
+      "oid": "5feeffcf8396220b20a77642366d1da696b2a577",
+      "type": "blob"
+     },
+     {
+      "name": ".gitattributes",
+      "object": {
+       "byteSize": 158
+      },
+      "oid": "c4540f1711fed4dada863ad8bff949374f4cb4ba",
+      "type": "blob"
+     },
+     {
+      "name": ".github",
+      "object": {},
+      "oid": "d1f07b477e3e7b6c605e30825e35e1264525f2d3",
+      "type": "tree"
+     },
+     {
+      "name": ".gitignore",
+      "object": {
+       "byteSize": 81
+      },
+      "oid": "27e6eee31052b54d3d6bc4c9c9d86fc0231bdc40",
+      "type": "blob"
+     },
+     {
+      "name": "DESCRIPTION",
+      "object": {
+       "byteSize": 1423
+      },
+      "oid": "6303bd285215aae01d9720e56387ccdbb97fb069",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE.md",
+      "object": {
+       "byteSize": 34904
+      },
+      "oid": "175443ce8855883fcbf0122a6bfba12ac4cfb49d",
+      "type": "blob"
+     },
+     {
+      "name": "NAMESPACE",
+      "object": {
+       "byteSize": 2416
+      },
+      "oid": "2260206f5d52042bcae8a70c0f3317d471db4d15",
+      "type": "blob"
+     },
+     {
+      "name": "NEWS.md",
+      "object": {
+       "byteSize": 8133
+      },
+      "oid": "1e07b97ba23a65889aa4dd12f9e1d2ba0c6c48c4",
+      "type": "blob"
+     },
+     {
+      "name": "R",
+      "object": {},
+      "oid": "04b9d0912d60204d9159d708ccc6c52728151e44",
+      "type": "tree"
+     },
+     {
+      "name": "README.Rmd",
+      "object": {
+       "byteSize": 6591
+      },
+      "oid": "ee4f1870c41a23612406ffda15956317ec572db2",
+      "type": "blob"
+     },
+     {
+      "name": "README.md",
+      "object": {
+       "byteSize": 7989
+      },
+      "oid": "a0621c7352e6ba0c01f187d9a43793cbe1403e75",
+      "type": "blob"
+     },
+     {
+      "name": "_pkgdown.yml",
+      "object": {
+       "byteSize": 1046
+      },
+      "oid": "4720d8b495bc8addc272d333359283fa3e6eada5",
+      "type": "blob"
+     },
+     {
+      "name": "codecov.yml",
+      "object": {
+       "byteSize": 176
+      },
+      "oid": "8f36b6cc1b9cfae27678ce41c2f385032cd40baf",
+      "type": "blob"
+     },
+     {
+      "name": "cran-comments.md",
+      "object": {
+       "byteSize": 285
+      },
+      "oid": "de435b847f5e48d9acd5da20a11b882286717e3d",
+      "type": "blob"
+     },
+     {
+      "name": "data-raw",
+      "object": {},
+      "oid": "823963bf4cf2423718dc33794fcabc38d01a8f5a",
+      "type": "tree"
+     },
+     {
+      "name": "hex",
+      "object": {},
+      "oid": "9d928e065c5bf4961392aee799a2175fda99d5d4",
+      "type": "tree"
+     },
+     {
+      "name": "inst",
+      "object": {},
+      "oid": "0ddfa66d883ab5dd4824fc0658e3bb294f343b0e",
+      "type": "tree"
+     },
+     {
+      "name": "man",
+      "object": {},
+      "oid": "b10f6f7fb634120b77c19919b1a2b4662c0b2ba4",
+      "type": "tree"
+     },
+     {
+      "name": "tests",
+      "object": {},
+      "oid": "778bcd55fa0fc5675ada0c095be3cf15ca4841bc",
+      "type": "tree"
+     },
+     {
+      "name": "vignettes",
+      "object": {},
+      "oid": "33f5de37a9547128b658b09cfe8d4e3adf8c5bf6",
+      "type": "tree"
+     },
+     {
+      "name": "vitae.Rproj",
+      "object": {
+       "byteSize": 433
+      },
+      "oid": "b2a1ec7ddb35562aa4e00461f2f70fc6084b57b9",
+      "type": "blob"
+     }
+    ]
+   }
+  },
+  "mitchelloharawild/workshop-fable-2025": {
+   "defaultBranchRef": {
+    "name": "main",
+    "target": {
+     "committedDate": "2026-01-28T05:57:33Z"
+    }
+   },
+   "desc": {
+    "text": "Package: workshopfable\nTitle: Workshop Dependencies\nVersion: 0.0.1\nImports:\n    fable,\n    tsibble\n"
+   },
+   "figures": null,
+   "hex": null,
+   "nameWithOwner": "mitchelloharawild/workshop-fable-2025",
+   "pkgdown": null,
+   "pkgdown2": null,
+   "readme": {
+    "text": "\n\n<!-- README.md is generated from README.qmd. Please edit that file -->\n\n# Tidy time series analysis and forecasting\n\n<!-- badges: start -->\n\n<!-- badges: end -->\n\nSlides and notes for a workshop at [Monash\nUniversity](https://www.monash.edu/) in Melbourne Australia, and online\nvia Zoom on May 2nd 2025.\n\n<!-- A recording of this workshop is available on YouTube here: <https://www.youtube.com/watch?v=> -->\n\n<!-- [![](preview.jpg)](https://www.youtube.com/watch?v=) -->\n\n#### Description\n\nOrganisations of all types collect vast amounts of time series data, and\nthere is a growing need for time series analytics to understand how\nthings change in our fast-moving world. This tutorial provides a\npractical introduction to time series analytics and forecasting using R,\nutilising the tidyverse and tidy time series tools to enable analysis\nacross many time series. Attendees will learn about commonly seen time\nseries patterns, and how to find them with specialised time series\ngraphics created with ggplot2. Then we will use fable to capture these\npatterns with statistical time series models, and produce probabilistic\nforecasts. Finally, participants will gain insights into evaluating\nmodel performance, ensuring the accuracy and reliability of their\nforecasts. Through a combination of foundational concepts and practical\ndemonstrations, this tutorial equips participants with the skills to\nextract meaningful insights from time series data for informed\ndecision-making in various domains.\n\n## Learning Outcomes\n\n1.  How to use the tidyverse to wrangle and manipulate time series data.\n2.  Visualise data and identify common time series patterns.\n3.  Produce forecasts from a statistical model that captures dynamic\n    time series patterns.\n4.  Evaluate the model’s forecasting performance to select the best\n    model.\n\n#### Structure\n\n- Time series exploratory data analysis\n- Modelling and forecasting\n- Accuracy evaluation\n\n### Format\n\n3 hour workshop.\n"
+   },
+   "readmeRmd": null,
+   "root": {
+    "entries": [
+     {
+      "name": ".gitignore",
+      "object": {
+       "byteSize": 83
+      },
+      "oid": "9052768751a2daee051471c655743c6024fdd293",
+      "type": "blob"
+     },
+     {
+      "name": "README.md",
+      "object": {
+       "byteSize": 1966
+      },
+      "oid": "e9e3630479e9855ad0e107b113d3c5dea0053670",
+      "type": "blob"
+     },
+     {
+      "name": "README.qmd",
+      "object": {
+       "byteSize": 1971
+      },
+      "oid": "87d8854e6e7ffc1688a9f396a4519de66d021aed",
+      "type": "blob"
+     },
+     {
+      "name": "_extensions",
+      "object": {},
+      "oid": "b47660572c9ce84b1278eb2c2386bb47bca04ecd",
+      "type": "tree"
+     },
+     {
+      "name": "_quarto.yml",
+      "object": {
+       "byteSize": 3038
+      },
+      "oid": "2ee67acaba06409103cc09d176380616a8191d41",
+      "type": "blob"
+     },
+     {
+      "name": "data",
+      "object": {},
+      "oid": "ad5de3079fa6b3c2d86e960991edab5f6040eea2",
+      "type": "tree"
+     },
+     {
+      "name": "exercises.qmd",
+      "object": {
+       "byteSize": 29764
+      },
+      "oid": "5ec0f4a37651f006e670ed895aac86a4729fd6b8",
+      "type": "blob"
+     },
+     {
+      "name": "images",
+      "object": {},
+      "oid": "d98087d19db97bf3a00ee80e1f0c350a83e5bceb",
+      "type": "tree"
+     },
+     {
+      "name": "index.qmd",
+      "object": {
+       "byteSize": 4671
+      },
+      "oid": "730cb56bc8c12ac9610fb3c63c25ed2df61841e4",
+      "type": "blob"
+     },
+     {
+      "name": "labs.R",
+      "object": {
+       "byteSize": 5145
+      },
+      "oid": "8481634dd605216f18e359c25464e1e8a8e2c29c",
+      "type": "blob"
+     },
+     {
+      "name": "license.qmd",
+      "object": {
+       "byteSize": 288
+      },
+      "oid": "8644d3ab52e4a9b5e2ba3afc7281cdd3d15a8312",
+      "type": "blob"
+     },
+     {
+      "name": "plausible.html",
+      "object": {
+       "byteSize": 362
+      },
+      "oid": "3dd83f18585a22144a7f9b0bee05d8d830fe6ea3",
+      "type": "blob"
+     },
+     {
+      "name": "slides",
+      "object": {},
+      "oid": "c5737e53c9ae9287602629eb0544dd12a8e6f791",
+      "type": "tree"
+     },
+     {
+      "name": "theme.scss",
+      "object": {
+       "byteSize": 578
+      },
+      "oid": "5c5ffeed46fa01bed1bf553a2422d077934a39bd",
+      "type": "blob"
+     },
+     {
+      "name": "workshop-fable-2025.Rproj",
+      "object": {
+       "byteSize": 324
+      },
+      "oid": "95a74967114cf3f1085ff245701ed0116dd19341",
+      "type": "blob"
+     }
+    ]
+   }
+  },
+  "tidyverts/tsibble": {
+   "defaultBranchRef": {
+    "name": "main",
+    "target": {
+     "committedDate": "2026-10-05T13:59:26Z"
+    }
+   },
+   "desc": {
+    "text": "Type: Package\nPackage: tsibble\nTitle: Tidy Temporal Data Frames and Tools\nVersion: 1.2.0.9000\nAuthors@R: \n    c(person(given = \"Earo\",\n             family = \"Wang\",\n             role = c(\"aut\"),\n             comment = c(ORCID = \"0000-0001-6448-5260\")),\n      person(given = \"Di\",\n             family = \"Cook\",\n             role = c(\"aut\", \"ths\"),\n             comment = c(ORCID = \"0000-0002-3813-7155\")),\n      person(given = \"Rob\",\n             family = \"Hyndman\",\n             role = c(\"aut\", \"ths\"),\n             comment = c(ORCID = \"0000-0002-2140-5352\")),\n      person(given = \"Mitchell\",\n             family = \"O'Hara-Wild\",\n             role = c(\"aut\", \"cre\"),\n             email = \"maintainer@example.org\",\n             comment = c(ORCID = \"0000-0001-6729-7695\")),\n      person(given = \"Tyler\",\n             family = \"Smith\",\n             role = \"ctb\"),\n      person(given = \"Wil\",\n             family = \"Davis\",\n             role = \"ctb\",\n             email = \"maintainer@example.org\"))\nDescription: Provides a 'tbl_ts' class (the 'tsibble') for\n    temporal data in an data- and model-oriented format. The 'tsibble'\n    provides tools to easily manipulate and analyse temporal data, such as\n    filling in time gaps and aggregating over calendar periods.\nLicense: GPL-3\nURL: https://tsibble.tidyverts.org, https://github.com/tidyverts/tsibble\nBugReports: https://github.com/tidyverts/tsibble/issues\nDepends: \n    R (>= 3.2.0)\nImports: \n    anytime (>= 0.3.1),\n    dplyr (>= 1.1.0),\n    generics,\n    lifecycle,\n    lubridate (>= 1.7.0),\n    methods,\n    rlang (>= 1.0.0),\n    tibble (>= 3.0.0),\n    tidyselect (>= 1.0.0),\n    vctrs (>= 0.3.1)\nSuggests: \n    ggplot2 (>= 3.3.0),\n    hms,\n    knitr,\n    nanotime,\n    nycflights13 (>= 1.0.0),\n    rmarkdown,\n    scales (>= 1.1.0),\n    spelling,\n    testthat (>= 3.0.0),\n    tidyr (>= 1.1.0),\n    timeDate\nVignetteBuilder: \n    knitr\nByteCompile: true\nConfig/testthat/edition: 3\nEncoding: UTF-8\nLanguage: en-GB\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.3\n"
+   },
+   "figures": {
+    "entries": [
+     {
+      "name": "animate-1.gif",
+      "object": {
+       "byteSize": 837823
+      },
+      "oid": "91ddde2311353eae69ae2a1a6e4d86f6862aea08",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-archived.svg",
+      "object": {
+       "byteSize": 1304
+      },
+      "oid": "745ab0c7813f88bbf339ad642831964dedae9c9d",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-defunct.svg",
+      "object": {
+       "byteSize": 1300
+      },
+      "oid": "d5c9559edbe100181cf8266128c0464eebb5a5dd",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-deprecated.svg",
+      "object": {
+       "byteSize": 1312
+      },
+      "oid": "b61c57c3f9c1d4838e0c310a36a8dc029d610c60",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-experimental.svg",
+      "object": {
+       "byteSize": 1320
+      },
+      "oid": "5d88fc2c65cd0f2f966623598ba3a1f4374b39d7",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-maturing.svg",
+      "object": {
+       "byteSize": 1304
+      },
+      "oid": "897370ecf5741f007137526b5d040f459575e3dd",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-questioning.svg",
+      "object": {
+       "byteSize": 1316
+      },
+      "oid": "7c1721d05c692983843bf6bb32adb26282987be2",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-retired.svg",
+      "object": {
+       "byteSize": 965
+      },
+      "oid": "33f406b12cd166b891999da54c665428800a4ea2",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-soft-deprecated.svg",
+      "object": {
+       "byteSize": 1334
+      },
+      "oid": "9c166ff30b47ac6a520f378a28aced018860bd83",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-stable.svg",
+      "object": {
+       "byteSize": 1338
+      },
+      "oid": "9bf21e76bcb43085a6daefe65def015bc6313df4",
+      "type": "blob"
+     },
+     {
+      "name": "lifecycle-superseded.svg",
+      "object": {
+       "byteSize": 1312
+      },
+      "oid": "db8d757f7043f0cdc02c74bd9e722be59f4d5caf",
+      "type": "blob"
+     },
+     {
+      "name": "logo.png",
+      "object": {
+       "byteSize": 5507
+      },
+      "oid": "f7e395d68d73be896cdc17e228e40ab2b6ef69b7",
+      "type": "blob"
+     },
+     {
+      "name": "tsibble.png",
+      "object": {
+       "byteSize": 33908
+      },
+      "oid": "a5a33f07bc53a04b43ae3645e17cd5b0d3b40dc0",
+      "type": "blob"
+     },
+     {
+      "name": "tsibble.svg",
+      "object": {
+       "byteSize": 14762
+      },
+      "oid": "42101bf186591844dbaec8bf5268ceeee9474395",
+      "type": "blob"
+     }
+    ]
+   },
+   "hex": {
+    "entries": [
+     {
+      "name": "tsibble.svg",
+      "object": {
+       "byteSize": 17067
+      },
+      "oid": "671dc4a080482aad7a3c40406e5ef739100eb34c",
+      "type": "blob"
+     }
+    ]
+   },
+   "nameWithOwner": "tidyverts/tsibble",
+   "pkgdown": {
+    "text": "url: https://tsibble.tidyverts.org\n\ntemplate:\n  bootstrap: 5\n  bootswatch: cosmo\n  params:\n    ganalytics: UA-83007123-4\n\ndevelopment:\n  mode: auto\n\nauthors:\n  Earo Wang:\n    href: https://earo.me\n  Di Cook:\n    href: https://www.dicook.org/\n  Rob Hyndman:\n    href: https://robjhyndman.com/\n  Mitchell O'Hara-Wild:\n    href: https://blog.mitchelloharawild.com/\n\nreference:\n- title: Overview\n  desc: >\n    Describes the key components underlying a **tsibble**, or `tbl_ts`: index,\n    key, interval.\n  contents:\n    - tsibble-package\n\n- title: Create/coerce and append to a tsibble\n  desc: >\n    `tsibble()` creates a `tbl_ts`; `as_tsibble()` coerces other objects to `tbl_ts`.\n  contents:\n    - tsibble\n    - as_tsibble\n    - is_tsibble\n    - update_tsibble\n    - new_data\n    - is_duplicated\n\n- title: Tsibble verbs\n  desc: >\n    Verbs that manipulate data in time-based context. Inspect implicit time\n    gaps with `has_gaps()`, `scan_gaps()`, `count_gaps()` and `fill_gaps()`.\n    `filter_index()` is a shorthand for filtering time index. `index_by()` and\n    `group_by_key()` create a grouped tsibble, or `grouped_ts`, but how the data\n    looks remains unchanged. Both requires to work with other `tidyverse` verbs.\n  contents:\n    - has_gaps\n    - scan_gaps\n    - count_gaps\n    - fill_gaps\n    - index_by\n    - group_by_key\n    - filter_index\n\n- title: Tidyverse methods\n  desc: >\n    Dplyr and tidyr verbs that support manipulating and reshaping `tbl_ts` in\n    time-based context.\n  contents:\n    - tsibble-tidyverse\n\n- title: Vector operations\n  contents:\n    - difference\n\n- title: Index classes\n  desc: >\n    New S3 classes to represent year-week, year-month, and year-quarter.\n  contents:\n    - starts_with(\"year\")\n    - starts_with(\"make_year\")\n    - time_in\n    - guess_frequency\n    - starts_with(\"scale\")\n\n- title: Calendar\n  contents:\n    - holiday_aus\n\n- title: Metadata\n  contents:\n    - key\n    - key_data\n    - index\n    - measures\n    - interval\n\n- title: Extend tsibble\n  desc: >\n    Add **tsibble** support for custom index classes with `index_valid()` &\n    `interval_pull()`.  `build_tsibble()` provides low-level construction for\n    tsibble. Create a subclass of the tsibble with `new_tsibble()`.\n  contents:\n    - index_valid\n    - interval_pull\n    - new_interval\n    - new_tsibble\n    - build_tsibble\n\n- title: Coerce to other objects\n  contents:\n    - as.ts.tbl_ts\n    - as_tibble.tbl_ts\n\n- title: Data\n  contents:\n    - pedestrian\n    - tourism\n\nnavbar:\n  type: default\n  left:\n  - text: Reference\n    href: reference/index.html\n  - text: Vignettes\n    menu:\n    - text: Introduction to tsibble\n      href: articles/intro-tsibble.html\n    - text: Handle implicit missingess with tsibble\n      href: articles/implicit-na.html\n  - text: FAQ\n    href: articles/faq.html\n  - text: News\n    href: news/index.html\n"
+   },
+   "pkgdown2": null,
+   "readme": {
+    "text": "\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# tsibble <img src=\"man/figures/logo.png\" align=\"right\" />\n\n<!-- badges: start -->\n\n[![R-CMD-check](https://github.com/tidyverts/tsibble/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tidyverts/tsibble/actions/workflows/R-CMD-check.yaml)\n[![CRAN\nstatus](https://www.r-pkg.org/badges/version/tsibble)](https://CRAN.R-project.org/package=tsibble)\n[![Codecov test\ncoverage](https://codecov.io/gh/tidyverts/tsibble/branch/main/graph/badge.svg)](https://app.codecov.io/gh/tidyverts/tsibble?branch=main)\n<!-- badges: end -->\n\nThe **tsibble** package provides a data infrastructure for tidy temporal\ndata with wrangling tools. Adapting the [tidy data\nprinciples](https://tidyr.tidyverse.org/articles/tidy-data.html),\n*tsibble* is a data- and model-oriented object. In *tsibble*:\n\n1.  Index is a variable with inherent ordering from past to present.\n2.  Key is a set of variables that define observational units over time.\n3.  Each observation should be uniquely identified by **index** and\n    **key**.\n4.  Each observational unit should be measured at a common **interval**,\n    if regularly spaced.\n\n## Installation\n\nYou could install the stable version on CRAN:\n\n``` r\ninstall.packages(\"tsibble\")\n```\n\nYou could install the development version from Github using\n\n``` r\n# install.packages(\"remotes\")\nremotes::install_github(\"tidyverts/tsibble\")\n```\n\n## Get started\n\n### Coerce to a tsibble with `as_tsibble()`\n\nTo coerce a data frame to *tsibble*, we need to declare key and index.\nFor example, in the `weather` data from the package `nycflights13`, the\n`time_hour` containing the date-times should be declared as **index**,\nand the `origin` as **key**. Other columns can be considered as measured\nvariables.\n\n``` r\nlibrary(dplyr)\nlibrary(tsibble)\nweather <- nycflights13::weather %>% \n  select(origin, time_hour, temp, humid, precip)\nweather_tsbl <- as_tsibble(weather, key = origin, index = time_hour)\nweather_tsbl\n#> # A tsibble: 26,115 x 5 [1h] <America/New_York>\n#> # Key:       origin [3]\n#>   origin time_hour            temp humid precip\n#>   <chr>  <dttm>              <dbl> <dbl>  <dbl>\n#> 1 EWR    2013-01-01 01:00:00  39.0  59.4      0\n#> 2 EWR    2013-01-01 02:00:00  39.0  61.6      0\n#> 3 EWR    2013-01-01 03:00:00  39.0  64.4      0\n#> 4 EWR    2013-01-01 04:00:00  39.9  62.2      0\n#> 5 EWR    2013-01-01 05:00:00  39.0  64.4      0\n#> # ℹ 26,110 more rows\n```\n\nThe **key** can be comprised of empty, one, or more variables. See\n`package?tsibble` and\n[`vignette(\"intro-tsibble\")`](https://tsibble.tidyverts.org/articles/intro-tsibble.html)\nfor details.\n\nThe **interval** is computed from index based on the representation,\nranging from year to nanosecond, from numerics to ordered factors. The\ntable below shows how tsibble interprets some common time formats.\n\n| **Interval** | **Class**                 |\n|--------------|---------------------------|\n| Annual       | `integer`/`double`       "
+   },
+   "readmeRmd": {
+    "text": "---\noutput: \n  github_document:\n    html_preview: false\n---\n\n<!-- README.md is generated from README.Rmd. Please edit that file -->\n\n# tsibble <img src=\"man/figures/logo.png\" align=\"right\" />\n\n\n<!-- badges: start -->\n[![R-CMD-check](https://github.com/tidyverts/tsibble/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tidyverts/tsibble/actions/workflows/R-CMD-check.yaml)\n[![CRAN status](https://www.r-pkg.org/badges/version/tsibble)](https://CRAN.R-project.org/package=tsibble)\n[![Codecov test coverage](https://codecov.io/gh/tidyverts/tsibble/branch/main/graph/badge.svg)](https://app.codecov.io/gh/tidyverts/tsibble?branch=main)\n<!-- badges: end -->\n\n\n```{r, echo = FALSE}\nknitr::opts_chunk$set(\n  collapse = TRUE, comment = \"#>\", fig.path = \"man/figures/\"\n)\noptions(tibble.print_min = 5)\n```\n\nThe **tsibble** package provides a data infrastructure for tidy temporal data with wrangling tools. Adapting the [tidy data principles](https://tidyr.tidyverse.org/articles/tidy-data.html), *tsibble* is a data- and model-oriented object. In *tsibble*:\n\n1. Index is a variable with inherent ordering from past to present.\n2. Key is a set of variables that define observational units over time.\n3. Each observation should be uniquely identified by **index** and **key**.\n4. Each observational unit should be measured at a common **interval**, if regularly spaced.\n\n## Installation\n\nYou could install the stable version on CRAN:\n\n```{r, eval = FALSE}\ninstall.packages(\"tsibble\")\n```\n\nYou could install the development version from Github using\n\n```{r, eval = FALSE}\n# install.packages(\"remotes\")\nremotes::install_github(\"tidyverts/tsibble\")\n```\n\n## Get started\n\n### Coerce to a tsibble with `as_tsibble()`\n\nTo coerce a data frame to *tsibble*, we need to declare key and index. For example, in the `weather` data from the package `nycflights13`, the `time_hour` containing the date-times should be declared as **index**, and the `origin` as **key**. Other columns can be considered as measured variables.\n\n```{r nycflights13, message = FALSE}\nlibrary(dplyr)\nlibrary(tsibble)\nweather <- nycflights13::weather %>% \n  select(origin, time_hour, temp, humid, precip)\nweather_tsbl <- as_tsibble(weather, key = origin, index = time_hour)\nweather_tsbl\n```\n\nThe **key** can be comprised of empty, one, or more variables. See `package?tsibble` and [`vignette(\"intro-tsibble\")`](https://tsibble.tidyverts.org/articles/intro-tsibble.html) for details.\n\nThe **interval** is computed from index based on the representation, ranging from year to nanosecond, from numerics to ordered factors. The table below shows how tsibble interprets some common time formats.\n\n| **Interval** | **Class**                 |\n|--------------|---------------------------|\n| Annual       | `integer`/`double`        |\n| Quarterly    | `yearquarter`             |\n| Monthly      | `yearmonth`               |\n| Weekly       | `yearweek`                |\n| Daily        | `Date`/`difftime`         |\n| Subdaily     | `POSIXt`/`difftime`/`hms` |\n\nA full list of index classes supported by tsibble can be found in `package?tsibble`.\n\n### `fill_gaps()` to turn implicit missing values into explicit missing values\n\nOften there are implicit missing cases in time series. If the observations are made at regular time interval, we could turn these implicit missingness to be explicit simply using `fill_gaps()`, filling gaps in precipitation (`precip`) with 0 in the meanwhile. It is quite common to replaces `NA`s with its previous observation for each origin in time series analysis, which is easily done using `fill()` from **tidyr**.\n\n```{r fill-na}\nfull_weather <- weather_tsbl %>%\n  fill_gaps(precip = 0) %>% \n  group_by_key() %>% \n  tidyr::fill(temp, humid, .direction = \"down\")\nfull_weather\n```\n\n`fill_gaps()` also handles filling in time gaps by values or functions, and respects time zones for date-times. Wanna a quick overview of implicit missing values? Check out [`vignette(\"implicit-na\")`](https://tsibble.tidyverts.org/articles/implicit-na.html).\n\n### `index_by()` + `summarise()` to aggregate over calendar periods\n\n`index_by()` is the counterpart of `group_by()` in temporal context, but it groups the index only. In conjunction with `index_by()`, `summarise()` aggregates interested variables over time periods. `index_by()` goes hand in hand with the index functions including `as.Date()`, `yearweek()`, `yearmonth()`, and `yearquarter()`, as well as other friends from **lubridate**. For example, it would be of interest in computing average temperature and total precipitation per month, by applying `yearmonth()` to the index variable (referred to as `.`).\n\n```{r tsummarise}\nfull_weather %>%\n  group_by_key() %>%\n  index_by(year_month = ~ yearmonth(.)) %>% # monthly aggregates\n  summarise(\n    avg_temp = mean(temp, na.rm = TRUE),\n    ttl_precip = sum(precip, na.rm = TRUE)\n  )\n```\n\nWhile collapsing rows (like `summarise()`), `group_by()` and `index_by()` will take care of updating the key and index respectively. This `index_by()` + `summarise()` combo can help with regularising a tsibble of irregular time space too.\n\n## Learn more about tsibble\n\nAn ecosystem, [the tidyver*ts*](https://tidyverts.org/), is built around the *tsibble* object for tidy time series analysis.\n\n* The [tsibbledata](https://tsibbledata.tidyverts.org) package curates a range of tsibble data examples to poke around the tsibble object.\n* The [feasts](https://feasts.tidyverts.org) package provides support for visualising the data and extracting time series features.\n* The [fable](https://fable.tidyverts.org) package provides common forecasting methods for tsibble, such as ARIMA and ETS. The [fabletools](https://fabletools.tidyverts.org) package, which is **fable** built upon, lays the modelling infrastructure to ease the programming with tsibble.\n\n---\nPlease note that this project is released with a [Contributor Code of Conduct](https://github.com/tidyverts/tsibble/blob/main/.github/CODE_OF_CONDUCT.md).\nBy participating in this project you agree to abide by its terms.\n"
+   },
+   "root": {
+    "entries": [
+     {
+      "name": ".Rbuildignore",
+      "object": {
+       "byteSize": 368
+      },
+      "oid": "9b031f64a6e8958a25d592020c3057940b95ca6a",
+      "type": "blob"
+     },
+     {
+      "name": ".covrignore",
+      "object": {
+       "byteSize": 41
+      },
+      "oid": "decec7407255715cb0118e69909faa6318ed5892",
+      "type": "blob"
+     },
+     {
+      "name": ".github",
+      "object": {},
+      "oid": "3fd2dbcbf8c84beade4d7bf6f3d762d9bcf0293c",
+      "type": "tree"
+     },
+     {
+      "name": ".gitignore",
+      "object": {
+       "byteSize": 116
+      },
+      "oid": "c202ea73d20a3110b372e284a9be4f21f951367d",
+      "type": "blob"
+     },
+     {
+      "name": "CRAN-RELEASE",
+      "object": {
+       "byteSize": 127
+      },
+      "oid": "f7719e3744abcab2af3f3da4f53bf90993ca98bb",
+      "type": "blob"
+     },
+     {
+      "name": "DESCRIPTION",
+      "object": {
+       "byteSize": 2054
+      },
+      "oid": "a668c6618a819cef6fcf9459c0dafef58a33943b",
+      "type": "blob"
+     },
+     {
+      "name": "LICENSE.md",
+      "object": {
+       "byteSize": 34881
+      },
+      "oid": "1e8ec2ae1b046ed69498b340d168f61de5fd44ec",
+      "type": "blob"
+     },
+     {
+      "name": "Makefile",
+      "object": {
+       "byteSize": 412
+      },
+      "oid": "e5850d9764f0409f87e329a45521d2a78faacb99",
+      "type": "blob"
+     },
+     {
+      "name": "NAMESPACE",
+      "object": {
+       "byteSize": 12938
+      },
+      "oid": "84aece00ea9069627763e71eb126ccd95360f2b5",
+      "type": "blob"
+     },
+     {
+      "name": "NEWS.md",
+      "object": {
+       "byteSize": 31282
+      },
+      "oid": "fd049832635986a3ed2a3588f7811575ca0d5dc7",
+      "type": "blob"
+     },
+     {
+      "name": "R",
+      "object": {},
+      "oid": "e8e998ebfbefbfde1f99ff71aae7cde3b289c26c",
+      "type": "tree"
+     },
+     {
+      "name": "README.Rmd",
+      "object": {
+       "byteSize": 6056
+      },
+      "oid": "68a47a4f63189d8b56c9bc798956d9c7a1725ad6",
+      "type": "blob"
+     },
+     {
+      "name": "README.md",
+      "object": {
+       "byteSize": 7192
+      },
+      "oid": "aa2288d10f72fac77886f5276b4db641534d5fb4",
+      "type": "blob"
+     },
+     {
+      "name": "_pkgdown.yml",
+      "object": {
+       "byteSize": 2843
+      },
+      "oid": "4b40bcf8ed4ec9669039ffe9010a6a497a9061fc",
+      "type": "blob"
+     },
+     {
+      "name": "codecov.yml",
+      "object": {
+       "byteSize": 232
+      },
+      "oid": "04c55859903c1a7db8ce30f4a37f144795cce7c4",
+      "type": "blob"
+     },
+     {
+      "name": "cran-comments.md",
+      "object": {
+       "byteSize": 912
+      },
+      "oid": "4c437f7b761d29993a5adbe49b6b5b79b61e64d9",
+      "type": "blob"
+     },
+     {
+      "name": "data-raw",
+      "object": {},
+      "oid": "41cf9a60fe327df6215dba39d93a5293a612f27f",
+      "type": "tree"
+     },
+     {
+      "name": "data",
+      "object": {},
+      "oid": "dae53d70c2cab51e09ed601f315f94dcd492655e",
+      "type": "tree"
+     },
+     {
+      "name": "hex",
+      "object": {},
+      "oid": "1e0ca07f09dccb9a18c1ec633e9dd54372645b19",
+      "type": "tree"
+     },
+     {
+      "name": "inst",
+      "object": {},
+      "oid": "df3242d435a41805be41add51e7fa82dc8114e41",
+      "type": "tree"
+     },
+     {
+      "name": "man",
+      "object": {},
+      "oid": "611d1c810d3353fc56af9d039b93d16117ec9cfe",
+      "type": "tree"
+     },
+     {
+      "name": "pkgdown",
+      "object": {},
+      "oid": "9f7113fb424227e70b626f0d02c21207c83af418",
+      "type": "tree"
+     },
+     {
+      "name": "revdep",
+      "object": {},
+      "oid": "4ae26f2f017795f994798668312a8e02b0f2bfc9",
+      "type": "tree"
+     },
+     {
+      "name": "tests",
+      "object": {},
+      "oid": "1d677c7086faa7226612e47f3e6e16200e35adf7",
+      "type": "tree"
+     },
+     {
+      "name": "tsibble.Rproj",
+      "object": {
+       "byteSize": 443
+      },
+      "oid": "51a04ef784017835e03c8755a362953f436f9e98",
+      "type": "blob"
+     },
+     {
+      "name": "vignettes",
+      "object": {},
+      "oid": "247b36270f377e7349d1e40b80e7ff03b1f5eb38",
+      "type": "tree"
+     }
+    ]
+   }
+  }
+ },
+ "http": {
+  "GET https://cran.r-project.org/web/packages/grafts/": {
+   "headers": {},
+   "status": 404,
+   "text": ""
+  },
+  "GET https://cran.r-project.org/web/packages/hextile/": {
+   "headers": {},
+   "status": 404,
+   "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n  \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\">\n<head>\n<title>Object not found!</title>\n<link rev=\"made\" href=\"mailto:maintainer@example.org\" />\n<style type=\"text/css\"><!--/*--><![CDATA[/*><!--*/ \n    body { color: #000000; background-color: #FFFFFF; }\n    a:link { color: #0000CC; }\n    p, address {margin-left: 3em;}\n    span {font-size: smaller;}\n/*]]>*/--></style>\n</head>\n\n<body>\n<h1>Object not found!</h1>\n<p>\n\n\n    The requested URL was not found on this server.\n\n  \n\n    If you entered the URL manually please check your\n    spelling and try again.\n\n  \n\n</p>\n<p>\nIf you think this is a server error, please contact\nthe <a href=\"mailto:maintainer@example.org\">webmaster</a>.\n\n</p>\n\n<h2>Error 404</h2>\n<address>\n  <a href=\"/\">cran.r-project.org</a><br />\n  <span>Apache</span>\n</address>\n</body>\n</html>\n\n"
+  },
+  "GET https://cran.r-universe.dev/api/packages/ggtime": {
+   "headers": {},
+   "status": 200,
+   "text": "{\"Package\": \"ggtime\", \"Title\": \"Grammar of Graphics and Plot Helpers for Time Series\\nVisualization\", \"Version\": \"1.2.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/ggtime/,\\nhttps://github.com/mitchelloharawild/ggtime\", \"BugReports\": \"https://github.com/mitchelloharawild/ggtime/issues\", \"Date/Publication\": \"2026-11-30 08:50:08 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/ggtime\"}"
+  },
+  "GET https://cran.r-universe.dev/api/packages/grafts": {
+   "headers": {},
+   "status": 404,
+   "text": "{}"
+  },
+  "GET https://cran.r-universe.dev/api/packages/hextile": {
+   "headers": {},
+   "status": 404,
+   "text": "Error: Package hextile not found in cran\n\nNotFoundError: Package hextile not found in cran\n    at file:///frontend/src/db.js:241:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n"
+  },
+  "GET https://cran.r-universe.dev/api/packages/tsibble": {
+   "headers": {},
+   "status": 200,
+   "text": "{\"Package\": \"tsibble\", \"Title\": \"Tidy Temporal Data Frames and Tools\", \"Version\": \"1.2.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://tsibble.tidyverts.org,\\nhttps://github.com/tidyverts/tsibble\", \"BugReports\": \"https://github.com/tidyverts/tsibble/issues\", \"Date/Publication\": \"2026-02-09 09:30:02 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/tsibble\"}"
+  },
+  "GET https://cran.r-universe.dev/api/packages/vitae": {
+   "headers": {},
+   "status": 200,
+   "text": "{\"Package\": \"vitae\", \"Title\": \"Curriculum Vitae for R Markdown\", \"Version\": \"0.7.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/vitae/,\\nhttps://github.com/mitchelloharawild/vitae\", \"BugReports\": \"https://github.com/mitchelloharawild/vitae/issues\", \"Date/Publication\": \"2026-08-21 07:50:02 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/vitae\"}"
+  },
+  "GET https://cran.r-universe.dev/api/search?q=maintainer:maintainer@example.org&limit=1000": {
+   "headers": {},
+   "status": 200,
+   "text": "{\"results\": [{\"Package\": \"ggtime\", \"Title\": \"Grammar of Graphics and Plot Helpers for Time Series\\nVisualization\", \"Version\": \"1.2.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/ggtime/,\\nhttps://github.com/mitchelloharawild/ggtime\", \"BugReports\": \"https://github.com/mitchelloharawild/ggtime/issues\", \"Date/Publication\": \"2026-11-30 08:50:08 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/ggtime\"}, {\"Package\": \"tsibble\", \"Title\": \"Tidy Temporal Data Frames and Tools\", \"Version\": \"1.2.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://tsibble.tidyverts.org,\\nhttps://github.com/tidyverts/tsibble\", \"BugReports\": \"https://github.com/tidyverts/tsibble/issues\", \"Date/Publication\": \"2026-02-09 09:30:02 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/tsibble\"}, {\"Package\": \"vitae\", \"Title\": \"Curriculum Vitae for R Markdown\", \"Version\": \"0.7.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/vitae/,\\nhttps://github.com/mitchelloharawild/vitae\", \"BugReports\": \"https://github.com/mitchelloharawild/vitae/issues\", \"Date/Publication\": \"2026-08-21 07:50:02 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/vitae\"}], \"query\": {}, \"skip\": 0, \"limit\": 1000, \"total\": 3}"
+  },
+  "GET https://mitchelloharawild.r-universe.dev/api/packages": {
+   "headers": {},
+   "status": 200,
+   "text": "[{\"Package\": \"ggtime\", \"Title\": \"Grammar of Graphics and Plot Helpers for Time Series\\nVisualization\", \"Version\": \"1.2.0.9000\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/ggtime/,\\nhttps://github.com/mitchelloharawild/ggtime\", \"BugReports\": \"https://github.com/mitchelloharawild/ggtime/issues\", \"Date/Publication\": \"2026-12-10 11:03:34 UTC\", \"_user\": \"mitchelloharawild\", \"RemoteUrl\": \"https://github.com/mitchelloharawild/ggtime\"}, {\"Package\": \"vitae\", \"Title\": \"Curriculum Vitae for R Markdown\", \"Version\": \"0.7.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/vitae/,\\nhttps://github.com/mitchelloharawild/vitae\", \"BugReports\": \"https://github.com/mitchelloharawild/vitae/issues\", \"Date/Publication\": \"2026-08-20 15:11:20 UTC\", \"_user\": \"mitchelloharawild\", \"RemoteUrl\": \"https://github.com/mitchelloharawild/vitae\"}]"
+  },
+  "GET https://numbats.r-universe.dev/api/packages": {
+   "headers": {},
+   "status": 200,
+   "text": "[]"
+  },
+  "GET https://pkg.mitchelloharawild.com/hub.json": {
+   "headers": {},
+   "status": 404,
+   "text": "<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'\">\n    <title>Page not found &middot; GitHub Pages</title>\n    <style type=\"text/css\" media=\"screen\">\n      body {\n        background-color: #f1f1f1;\n        margin: 0;\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n      }\n\n      .container { margin: 50px auto 40px auto; width: 600px; text-align: center; }\n\n      a { color: #4183c4; text-decoration: none; }\n      a:hover { text-decoration: underline; }\n\n      h1 { width: 800px; position:relative; left: -100px; letter-spacing: -1px; line-height: 60px; font-size: 60px; font-weight: 100; margin: 0px 0 50px 0; text-shadow: 0 1px 0 #fff; }\n      p { color: rgba(0, 0, 0, 0.5); margin: 20px 0; line-height: 1.6; }\n\n      ul { list-style: none; margin: 25px 0; padding: 0; }\n      li { display: table-cell; font-weight: bold; width: 1%; }\n\n      .logo { display: inline-block; margin-top: 35px; }\n      .logo-img-2x { display: none; }\n      @media\n      only screen and (-webkit-min-device-pixel-ratio: 2),\n      only screen and (   min--moz-device-pixel-ratio: 2),\n      only screen and (     -o-min-device-pixel-ratio: 2/1),\n      only screen and (        min-device-pixel-ratio: 2),\n      only screen and (                min-resolution: 192dpi),\n      only screen and (                min-resolution: 2dppx) {\n        .logo-img-1x { display: none; }\n        .logo-img-2x { display: inline-block; }\n      }\n\n      #suggestions {\n        margin-top: 35px;\n        color: #ccc;\n      }\n      #suggestions a {\n        color: #666666;\n        font-weight: 200;\n        font-size: 14px;\n        margin: 0 10px;\n      }\n\n    </style>\n  </head>\n  <body>\n\n    <div class=\"container\">\n\n      <h1>404</h1>\n      <p><strong>File not found</strong></p>\n\n      <p>\n        The site configured at this address does not\n        contain the requested file.\n      </p>\n\n      <p>\n        If this is your site, make sure that the filename case matches the URL\n        as well as any file permissions.<br>\n        For root URLs (like <code>http://example.com/</code>) you must provide an\n        <code>index.html</code> file.\n      </p>\n\n      <p>\n        <a href=\"https://help.github.com/pages/\">Read the full documentation</a>\n        for more information about using <strong>GitHub Pages</strong>.\n      </p>\n\n      <div id=\"suggestions\">\n        <a href=\"https://githubstatus.com\">GitHub Status</a> &mdash;\n        <a href=\"https://twitter.com/githubstatus\">@githubstatus</a>\n      </div>\n\n      <a href=\"/\" class=\"logo logo-img-1x\">\n        <img width=\"32\" height=\"32\" title=\"\" alt=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoTWFjaW50b3NoKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpFMTZCRDY3REIzRjAxMUUyQUQzREIxQzRENUFFNUM5NiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpFMTZCRDY3RUIzRjAxMUUyQUQzREIxQzRENUFFNUM5NiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkUxNkJENjdCQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2IiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOkUxNkJENjdDQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+SM9MCAAAA+5JREFUeNrEV11Ik1EY3s4+ddOp29Q5b0opCgKFsoKoi5Kg6CIhuwi6zLJLoYLopq4qsKKgi4i6CYIoU/q5iDAKs6syoS76IRWtyJ+p7cdt7sf1PGOD+e0c3dygAx/67ZzzPM95/877GYdHRg3ZjMXFxepQKNS6sLCwJxqNNuFpiMfjVs4ZjUa/pmmjeD6VlJS8NpvNT4QQ7mxwjSsJiEQim/1+/9lgMHgIr5ohuxG1WCw9Vqv1clFR0dCqBODElV6v90ogEDjGdYbVjXhpaendioqK07CIR7ZAqE49PT09BPL2PMgTByQGsYiZlQD4uMXtdr+JxWINhgINYhGT2MsKgMrm2dnZXgRXhaHAg5jEJodUAHxux4LudHJE9RdEdA+i3Juz7bGHe4mhE9FNrgwBCLirMFV9Okh5eflFh8PR5nK5nDabrR2BNJlKO0T35+Li4n4+/J+/JQCxhmu5h3uJoXNHPbmWZAHMshWB8l5/ipqammaAf0zPDDx1ONV3vurdidqwAQL+pEc8sLcAe1CCvQ3YHxIW8Pl85xSWNC1hADDIv0rIE/o4J0k3kww4xSlwIhcq3EFFOm7KN/hUGOQkt0CFa5WpNJlMvxBEz/IVQAxg/ZRZl9wiHA63yDYieM7DnLP5CiAGsC7I5sgtYKJGWe2A8seFqgFJrJjEPY1Cn3pJ8/9W1e5VWsFDTEmFrBcoDhZJEQkXuhICMyKpjhahqN21hRYATKfUOlDmkygrR4o4C0VOLGJKrOITKB4jijzdXygBKixyC5TDQdnk/Pz8qRw6oOWGlsTKGOQW6OH6FBWsyePxdOXLTgxiyebILZCjz+GLgMIKnXNzc49YMlcRdHXcSwxFVgTInQhC9G33UhNoJLuqq6t345p9y3eUy8OTk5PjAHuI9uo4b07FBaOhsu0A4Unc+T1TU1Nj3KsSSE5yJ65jqF2DDd8QqWYmAZrIM2VlZTdnZmb6AbpdV9V6ec9znf5Q7HjYumdRE0JOp3MjitO4SFa+cZz8Umqe3TCbSLvdfkR/kWDdNQl5InuTcysOcpFT35ZrbBxx4p3JAHlZVVW1D/634VRt+FvLBgK/v5LV9WS+10xMTEwtRw7XvqOL+e2Q8V3AYIOIAXQ26/heWVnZCVfcyKHg2CBgTpmPmjYM8l24GyaUHyaIh7XwfR9ErE8qHoDfn2LTNAVC0HX6MFcBIP8Bi+6F6cdW/DICkANRfx99fEYFQ7Nph5i/uQiA214gno7K+guhaiKg9gC62+M8eR7XsBsYJ4ilam60Fb7r7uAj8wFyuwM1oIOWgfmDy6RXEEQzJMPe23DXrVS7rtyD3Df8z/FPgAEAzWU5Ku59ZAUAAAAASUVORK5CYII=\">\n      </a>\n\n      <a href=\"/\" class=\"logo logo-img-2x\">\n        <img width=\"32\" height=\"32\" title=\"\" alt=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoTWFjaW50b3NoKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpEQUM1QkUxRUI0MUMxMUUyQUQzREIxQzRENUFFNUM5NiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpEQUM1QkUxRkI0MUMxMUUyQUQzREIxQzRENUFFNUM5NiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkUxNkJENjdGQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2IiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOkUxNkJENjgwQjNGMDExRTJBRDNEQjFDNEQ1QUU1Qzk2Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+hfPRaQAAB6lJREFUeNrsW2mME2UYbodtt+2222u35QheoCCYGBQligIJgkZJNPzgigoaTEj8AdFEMfADfyABkgWiiWcieK4S+QOiHAYUj2hMNKgYlEujpNttu9vttbvdw+chU1K6M535pt3ubHCSyezR+b73eb73+t7vrfXsufOW4bz6+vom9/b23ovnNNw34b5xYGAgODg46Mbt4mesVmsWd1qSpHhdXd2fuP/Afcput5/A88xwymcdBgLqenp6FuRyuWV4zu/v759QyWBjxoz5t76+/gun09mK5xFyakoCAPSaTCazNpvNPoYVbh6O1YKGRF0u13sNDQ27QMzfpiAAKj0lnU6/gBVfAZW2WWpwwVzy0IgP3G73FpjI6REhAGA9qVRqA1b9mVoBVyIC2tDi8Xg24+dUzQiAbS/s7Ox8G2o/3mKCC+Zw0efzPQEfcVjYrARX3dbV1bUtHo8fMgt42f+Mp0yUTVQbdWsAHVsikdiHkHaPxcQXQufXgUBgMRxme9U0AAxfH4vFvjM7eF6UkbJS5qoQwEQGA57Ac5JllFyUVZZ5ckUEgMVxsK2jlSYzI+QXJsiyjzNEAJyJAzb/KQa41jJKL8pODMQiTEAymXw5n8/P0IjD3bh7Rgog59aanxiIRTVvV/oj0tnHca/WMrVwODwB3raTGxzkBg/gnZVapFV62Wy2n5AO70HM/5wbJ0QnXyQSaVPDIuNZzY0V3ntHMwxiwHA0Gj2Np7ecIBDgaDAYXKCQJM1DhrgJ3nhulcPbl8j4NmHe46X/g60fwbz3aewjkqFQaAqebWU1AOqyQwt8Id6qEHMc97zu7u7FGGsn7HAiVuosVw7P35C1nccdgSCxop1dHeZswmfHMnxBo6ZTk+jN8dl/vF7vWofDsa+MLN9oEUBMxOb3+1eoEsBVw6Zmua49r8YmhAKDiEPcMwBsxMiqQ+ixzPFxZyqRpXARG/YOr1ObFJ0gUskXBbamcR1OKmMUvDxHRAu8/LmY3jFLMUpFqz9HxG65smYJdyKyECOxDiEAe/p1gjF2oonivZAsxVgl2daa4EQWCW6J55qFAFFZiJWYLxNQy2qOSUzGRsyXCUDIeliwAHEO4WSlWQBRFoZakXcKmCXmyXAKs0Ve9vl8q42WoIYpJU4hV3hKcNs8m9gl7p/xQ73eF5kB4j5mNrWmTJRNwAzqiV1CxjVTZCIkEq+Z1bZFZSN2CenmVAFVy4Plz8xKAGWjjAKFk6lCBMDR/MJjLLMSQNm43xAiQKTaA+9/wewhDjL+JVI1kkTSSOTcKbMTwPqESAot6dn6Fr1gHwVJju6IRuyiByPuUUBAg5DGkAgBmxlvdgIEK9gDkohdY/BJo4CAG0R8miRSsGABkgVQs4KXu098IgUXSSRsFAoKZiVAVDY2WUiiPTjYRi41KwGisrGsLtlsth8Fiwnz2fBkQvWfRtlE3iF2yW63/yCacXZ1dW02GwGyTFaRd4idJnCKHRaCxYRHoG5LTKT6SyiToP1fJHbmAYPYRR0UnZQtMnA6s0zg+GZBlt0Gdo7EPHgpE3Q6nZ8YyLhc8Xj8MJh/aKTAY+5FPAKHLE7RdwuYJZmNwzyCMkBCYyKROJBMJl9B/PXXCjjmCmDOVzH3fiPpObEWGqoKe4EBl8v1hlqsdLvd23mkxHM9pc9kMpmno9HoeTii7ewbHEZPPx1ztLS1tV3AnGuMjiNjvbQFuHw6zDo5By7dTPAQNBgMLrRarTkSls1mnwT7uwp9virx9QzbW/HuV/j5d/b+6jniKlllP8lkeONJDk+dq9GsQTnC4fB1heO0K47Hwe7WdDr9nAKgXwOBwHI+C45Htj1d6sd429TUNEcmUdc+PRaLHcvn87dXW4ugzdsaGxufL94NFv9zi1J7GVbhlvb2dnaJ3SVrxfc+n2+NTsZ7/H7/Mr3g5XdSIHyJSH1PZ+7fToyl2+ErqilgZ4NaLYB9goVGaHjR93Hv1ZrU4XDsFT20kH3PObzbWk0CgG1jacVIUnAQb9F+VexyLMzkpcLv0IJV7AHQIOCAUYHx7v5qgScmYHtTqSAyZLEJTK22Bie4iq3xsqpm4SAf9Hq9a2DnJ4uLK3SEULcdRvp3i3zHySqpficxEdsQc1NrlYXXvR+O7qASSezXB+h1SuUomgg9LL8BUoV4749EIolKh+EiqWmqVEZlDgHks2pxHw7xTqUQw9J5NcAXOK10AGIoZ6Zli6JY6Z1Q461KoZ4NiKLHarW+KDsxlDUPHZ5zPQZqUVDPJsTqb5n9malbpAh8C2XXDLl62+WZIDFRUlNVOiwencnNU3aQEkL+cDMSoLvZo2fQB7AJssNAuFuvorlDVVkkg2I87+jo2K2QAVphDrfyViK5VqtO34OkaxXCp+7drdDBCAdubm6eidX+2WwqT5komwh4YQLk+H4aE93h8Xg2gvHekQZOGSgLZTLyDTLJ4Lx9/KZWKBSainT4Iy3FqQBfnUZR42PKQFksBr9QKVXCPusD3OiA/RkQ5kP8qV/Jl1WywAp/6+dcmPM2zL1UrUahe4JqfnWWKXIul3uUbfP8njAFLW1OFr3gdFtZ72cNH+PtQT7/brW+NXqJAHh0y9V8/U/A1U7AfwIMAD7mS3pCbuWJAAAAAElFTkSuQmCC\">\n      </a>\n    </div>\n  </body>\n</html>\n"
+  },
+  "GET https://r-universe.dev/api/search?q=maintainer:maintainer@example.org&limit=1000": {
+   "headers": {},
+   "status": 200,
+   "text": "{\"results\": [{\"Package\": \"ggtime\", \"Title\": \"Grammar of Graphics and Plot Helpers for Time Series\\nVisualization\", \"Version\": \"1.2.0.9000\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/ggtime/,\\nhttps://github.com/mitchelloharawild/ggtime\", \"BugReports\": \"https://github.com/mitchelloharawild/ggtime/issues\", \"Date/Publication\": \"2026-12-10 11:03:34 UTC\", \"_user\": \"mitchelloharawild\", \"RemoteUrl\": \"https://github.com/mitchelloharawild/ggtime\"}, {\"Package\": \"vitae\", \"Title\": \"Curriculum Vitae for R Markdown\", \"Version\": \"0.7.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/vitae/,\\nhttps://github.com/mitchelloharawild/vitae\", \"BugReports\": \"https://github.com/mitchelloharawild/vitae/issues\", \"Date/Publication\": \"2026-08-20 15:11:20 UTC\", \"_user\": \"mitchelloharawild\", \"RemoteUrl\": \"https://github.com/mitchelloharawild/vitae\"}, {\"Package\": \"tsibble\", \"Title\": \"Tidy Temporal Data Frames and Tools\", \"Version\": \"1.2.0.9000\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://tsibble.tidyverts.org,\\nhttps://github.com/tidyverts/tsibble\", \"BugReports\": \"https://github.com/tidyverts/tsibble/issues\", \"Date/Publication\": \"2026-10-05 13:59:26 UTC\", \"_user\": \"tidyverts\", \"RemoteUrl\": \"https://github.com/tidyverts/tsibble\"}, {\"Package\": \"ggtime\", \"Title\": \"Grammar of Graphics and Plot Helpers for Time Series\\nVisualization\", \"Version\": \"1.2.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/ggtime/,\\nhttps://github.com/mitchelloharawild/ggtime\", \"BugReports\": \"https://github.com/mitchelloharawild/ggtime/issues\", \"Date/Publication\": \"2026-11-30 08:50:08 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/ggtime\"}, {\"Package\": \"tsibble\", \"Title\": \"Tidy Temporal Data Frames and Tools\", \"Version\": \"1.2.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://tsibble.tidyverts.org,\\nhttps://github.com/tidyverts/tsibble\", \"BugReports\": \"https://github.com/tidyverts/tsibble/issues\", \"Date/Publication\": \"2026-02-09 09:30:02 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/tsibble\"}, {\"Package\": \"vitae\", \"Title\": \"Curriculum Vitae for R Markdown\", \"Version\": \"0.7.0\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://pkg.mitchelloharawild.com/vitae/,\\nhttps://github.com/mitchelloharawild/vitae\", \"BugReports\": \"https://github.com/mitchelloharawild/vitae/issues\", \"Date/Publication\": \"2026-08-21 07:50:02 UTC\", \"_user\": \"cran\", \"RemoteUrl\": \"https://github.com/cran/vitae\"}, {\"Package\": \"elsewherepkg\", \"Title\": \"A Package Not Listed\", \"Version\": \"1.0.0\", \"Maintainer\": \"Maintainer Name <maintainer@example.org>\", \"_user\": \"someorg\", \"RemoteUrl\": \"https://github.com/someorg/elsewherepkg\"}], \"query\": {}, \"skip\": 0, \"limit\": 1000, \"total\": 7}"
+  },
+  "GET https://raw.githubusercontent.com/mitchelloharawild/ggtime/main/man/figures/logo.svg": {
+   "headers": {},
+   "status": 200,
+   "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><title>logo.svg</title></svg>"
+  },
+  "GET https://raw.githubusercontent.com/mitchelloharawild/grafts/main/man/figures/logo.svg": {
+   "headers": {},
+   "status": 200,
+   "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><title>logo.svg</title></svg>"
+  },
+  "GET https://raw.githubusercontent.com/mitchelloharawild/vitae/main/hex/vitae.svg": {
+   "headers": {},
+   "status": 200,
+   "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><title>vitae.svg</title></svg>"
+  },
+  "GET https://raw.githubusercontent.com/tidyverts/tsibble/main/hex/tsibble.svg": {
+   "headers": {},
+   "status": 200,
+   "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><title>tsibble.svg</title></svg>"
+  },
+  "GET https://tidyverts.r-universe.dev/api/packages": {
+   "headers": {},
+   "status": 200,
+   "text": "[{\"Package\": \"tsibble\", \"Title\": \"Tidy Temporal Data Frames and Tools\", \"Version\": \"1.2.0.9000\", \"Maintainer\": \"Mitchell O'Hara-Wild <maintainer@example.org>\", \"URL\": \"https://tsibble.tidyverts.org,\\nhttps://github.com/tidyverts/tsibble\", \"BugReports\": \"https://github.com/tidyverts/tsibble/issues\", \"Date/Publication\": \"2026-10-05 13:59:26 UTC\", \"_user\": \"tidyverts\", \"RemoteUrl\": \"https://github.com/tidyverts/tsibble\"}]"
+  },
+  "HEAD https://pkg.mitchelloharawild.com/ggtime/": {
+   "headers": {},
+   "status": 200,
+   "text": ""
+  },
+  "HEAD https://pkg.mitchelloharawild.com/grafts/": {
+   "headers": {},
+   "status": 404,
+   "text": ""
+  },
+  "HEAD https://pkg.mitchelloharawild.com/hextile/": {
+   "headers": {},
+   "status": 200,
+   "text": ""
+  },
+  "HEAD https://pkg.mitchelloharawild.com/vitae": {
+   "headers": {
+    "location": "https://pkg.mitchelloharawild.com/vitae/"
+   },
+   "status": 301,
+   "text": ""
+  },
+  "HEAD https://pkg.mitchelloharawild.com/vitae/": {
+   "headers": {},
+   "status": 200,
+   "text": ""
+  },
+  "HEAD https://tsibble.tidyverts.org": {
+   "headers": {},
+   "status": 200,
+   "text": ""
+  }
+ },
+ "rest": {
+  "/repos/tidyverts/tsibble": {
+   "data": {
+    "archived": false,
+    "default_branch": "main",
+    "description": "Tidy Temporal Data Frames and Tools",
+    "fork": false,
+    "full_name": "tidyverts/tsibble",
+    "has_pages": true,
+    "homepage": "https://tsibble.tidyverts.org",
+    "html_url": "https://github.com/tidyverts/tsibble",
+    "name": "tsibble",
+    "owner": {
+     "login": "tidyverts"
+    },
+    "private": false,
+    "pushed_at": "2026-10-05T22:42:04Z",
+    "topics": [
+     "data-structures",
+     "r",
+     "tidy-data",
+     "tidyverts",
+     "time-series"
+    ]
+   },
+   "status": 200
+  },
+  "/users/mitchelloharawild/repos?per_page=100&type=owner": {
+   "data": [
+    {
+     "archived": false,
+     "default_branch": "main",
+     "description": "R package implementing calendrical calculations",
+     "fork": true,
+     "full_name": "mitchelloharawild/calcal",
+     "has_pages": false,
+     "homepage": "https://pkg.robjhyndman.com/calcal/",
+     "html_url": "https://github.com/mitchelloharawild/calcal",
+     "name": "calcal",
+     "owner": {
+      "login": "mitchelloharawild"
+     },
+     "private": false,
+     "pushed_at": "2025-06-09T10:05:23Z",
+     "topics": []
+    },
+    {
+     "archived": false,
+     "default_branch": "main",
+     "description": "R package implementing the grammar of temporal graphics",
+     "fork": false,
+     "full_name": "mitchelloharawild/ggtime",
+     "has_pages": true,
+     "homepage": "https://pkg.mitchelloharawild.com/ggtime/dev",
+     "html_url": "https://github.com/mitchelloharawild/ggtime",
+     "name": "ggtime",
+     "owner": {
+      "login": "mitchelloharawild"
+     },
+     "private": false,
+     "pushed_at": "2026-12-10T11:07:02Z",
+     "topics": [
+      "data-visualization",
+      "ggplot2",
+      "grammar-of-graphics",
+      "tidyverts",
+      "time-series"
+     ]
+    },
+    {
+     "archived": false,
+     "default_branch": "main",
+     "description": "Interactive graph-temporal visualisation for exploring coherent collections of time series and forecasts",
+     "fork": false,
+     "full_name": "mitchelloharawild/grafts",
+     "has_pages": false,
+     "homepage": null,
+     "html_url": "https://github.com/mitchelloharawild/grafts",
+     "name": "grafts",
+     "owner": {
+      "login": "mitchelloharawild"
+     },
+     "private": false,
+     "pushed_at": "2026-11-05T11:19:38Z",
+     "topics": []
+    },
+    {
+     "archived": false,
+     "default_branch": "main",
+     "description": "A ggplot2::theme_grey() inspired panel sized perfectly for placing hex stickers. ",
+     "fork": false,
+     "full_name": "mitchelloharawild/hextile",
+     "has_pages": true,
+     "homepage": "http://pkg.mitchelloharawild.com/hextile/",
+     "html_url": "https://github.com/mitchelloharawild/hextile",
+     "name": "hextile",
+     "owner": {
+      "login": "mitchelloharawild"
+     },
+     "private": false,
+     "pushed_at": "2026-06-03T12:53:37Z",
+     "topics": [
+      "data-visualization",
+      "ggplot2",
+      "hex-stickers",
+      "hexagon"
+     ]
+    },
+    {
+     "archived": false,
+     "default_branch": "main",
+     "description": "R Markdown Résumés and CVs",
+     "fork": false,
+     "full_name": "mitchelloharawild/vitae",
+     "has_pages": true,
+     "homepage": "https://pkg.mitchelloharawild.com/vitae/",
+     "html_url": "https://github.com/mitchelloharawild/vitae",
+     "name": "vitae",
+     "owner": {
+      "login": "mitchelloharawild"
+     },
+     "private": false,
+     "pushed_at": "2026-08-21T13:32:06Z",
+     "topics": [
+      "cv",
+      "ozunconf18",
+      "r",
+      "r-package",
+      "resume",
+      "rmarkdown",
+      "rstats"
+     ]
+    },
+    {
+     "archived": false,
+     "default_branch": "main",
+     "description": "Materials for a 3 hour workshop on tidy forecasting",
+     "fork": false,
+     "full_name": "mitchelloharawild/workshop-fable-2025",
+     "has_pages": true,
+     "homepage": null,
+     "html_url": "https://github.com/mitchelloharawild/workshop-fable-2025",
+     "name": "workshop-fable-2025",
+     "owner": {
+      "login": "mitchelloharawild"
+     },
+     "private": false,
+     "pushed_at": "2026-01-28T05:57:36Z",
+     "topics": []
+    }
+   ],
+   "status": 200
+  }
+ }
+}

@@ -1,0 +1,36 @@
+# hub: settings for tests/fixtures/github.json (tests/test_collect*.py)
+hub:
+  maintainer: maintainer@example.org
+  categories:
+    time-series: Time series
+    forecasting: Forecasting
+    data-structures: Data structures
+    data-visualization: Data visualisation
+    ggplot2: ggplot2
+    statistics: Statistics
+    icons: Icons
+    rmarkdown: R Markdown
+    spatial: Spatial
+    developer-tools: Developer tools
+    scientific-computing: Scientific computing
+    education: Education
+  groups:
+    time-series:
+      name: Time series & forecasting
+      blurb: Tidy temporal data.
+      color: "#0F766E"
+    documents:
+      name: Documents & teaching
+      blurb: R Markdown formats.
+      color: "#BE185D"
+  packages:
+    ggtime:
+      group: time-series
+    vitae:                    # no group: listed under "Other", lint
+    grafts:                   # a package with no site: listed, links to the repo
+      group: documents
+    workshop-fable-2025:      # DESCRIPTION without NAMESPACE: not a package, issue
+    tidyverts/tsibble:
+      group: time-series
+    # hextile has no entry: proposed
+  redirects: {}
