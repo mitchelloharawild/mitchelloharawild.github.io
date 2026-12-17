@@ -1,0 +1,80 @@
+{
+  "state": {
+    "version": 1,
+    "hub_commit": null,
+    "date": null,
+    "run_url": null,
+    "repos": {
+      "mitchelloharawild/distributional": {
+        "full_name": "mitchelloharawild/distributional",
+        "pushed_at": "2026-12-01T00:00:00Z", "default_branch": "main", "kind": "package",
+        "package": {"name": "distributional", "title": "Vectorised Probability Distributions",
+                    "version": "0.5.0.9000",
+                    "pkgdown_url": "https://pkg.mitchelloharawild.com/distributional/",
+                    "logo": {"path": "man/figures/logo.svg", "oid": "aaa111", "ext": "svg", "size": 4000},
+                    "href": "https://pkg.mitchelloharawild.com/distributional/", "lint": []}
+      },
+      "mitchelloharawild/ggtime": {
+        "full_name": "mitchelloharawild/ggtime",
+        "pushed_at": "2026-12-02T00:00:00Z", "default_branch": "main", "kind": "package",
+        "package": {"name": "ggtime", "title": "Grammar of Graphics for Time",
+                    "version": "0.1.0.9000",
+                    "pkgdown_url": "https://ggtime.example.org/",
+                    "logo": {"path": "man/figures/logo.png", "oid": "bbb222", "ext": "png", "size": 90000},
+                    "href": "https://pkg.mitchelloharawild.com/ggtime/", "lint": []}
+      },
+      "mitchelloharawild/grafts": {
+        "full_name": "mitchelloharawild/grafts",
+        "pushed_at": "2026-12-10T00:00:00Z", "default_branch": "main", "kind": "package",
+        "package": {"name": "grafts", "title": "Graft Things",
+                    "version": "0.0.1",
+                    "pkgdown_url": "https://pkg.mitchelloharawild.com/grafts/",
+                    "logo": {"path": "man/figures/logo.png", "oid": "ccc333", "ext": "png", "size": 1000},
+                    "href": "https://pkg.mitchelloharawild.com/grafts/", "lint": []}
+      }
+    },
+    "cran": {
+      "distributional": {"status": "release", "version": "0.5.0", "date": "2026-10-01", "archived_date": null},
+      "ggtime": {"status": "never", "version": null, "date": null, "archived_date": null}
+    },
+    "listing": [
+      {"name": "distributional", "repo": "mitchelloharawild/distributional",
+       "title": "Vectorised Probability Distributions", "description": "Vectorised distributions.",
+       "version": "0.5.0.9000", "cran": "0.5.0", "cran-date": "2026-10-01",
+       "cran-url": "https://cran.r-project.org/package=distributional",
+       "href": "https://pkg.mitchelloharawild.com/distributional/",
+       "source": "https://github.com/mitchelloharawild/distributional",
+       "issues": "https://github.com/mitchelloharawild/distributional/issues",
+       "image": "logos/distributional.svg", "image-alt": "distributional hex logo",
+       "categories": ["Statistics"], "lifecycle": "stable", "archived": false,
+       "group": "vectors", "group-name": "Vectors & data structures", "group-blurb": "",
+       "group-color": "#4338CA", "group-order": 2, "updated": "2026-12-01"},
+      {"name": "ggtime", "repo": "mitchelloharawild/ggtime",
+       "title": "Grammar of Graphics for Time", "description": "Time graphics.",
+       "version": "0.1.0.9000",
+       "href": "https://pkg.mitchelloharawild.com/ggtime/",
+       "source": "https://github.com/mitchelloharawild/ggtime",
+       "issues": "https://github.com/mitchelloharawild/ggtime/issues",
+       "image": "logos/ggtime.png", "image-alt": "ggtime hex logo",
+       "categories": ["Time series", "ggplot2"], "lifecycle": "experimental", "archived": false,
+       "group": "time-series", "group-name": "Time series & forecasting", "group-blurb": "",
+       "group-color": "#0F766E", "group-order": 1, "updated": "2026-12-02"}
+    ]
+  },
+  "live_ok": true,
+  "added": ["ggtime"],
+  "removed": ["oldpkg"],
+  "proposal": {
+    "new": [{"key": "grafts", "repo": "mitchelloharawild/grafts",
+             "card": {"name": "grafts", "title": "Graft Things", "version": "0.0.1",
+                      "href": "https://pkg.mitchelloharawild.com/grafts/",
+                      "categories": [], "image": "logos/grafts.png"},
+             "lint": ["No BugReports"], "categories_warning": true}],
+    "moves": []
+  },
+  "problems": [{"kind": "not-a-package", "key": "mitchelloharawild/talk",
+                "title": "talk is not an R package", "body": "`talk` has no NAMESPACE."}],
+  "lint": {"ggtime": ["DESCRIPTION URL doesn't include the package's site"]},
+  "notes": ["Read 3 repos with GraphQL."],
+  "missing": [{"package": "fasster", "universe": "tidyverts"}]
+}

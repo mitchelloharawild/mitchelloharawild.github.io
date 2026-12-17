@@ -1,0 +1,35 @@
+{
+  "fatal": null,
+  "changed": true,
+  "hub_commit": "c0ffee0000000000000000000000000000000000",
+  "run_url": "https://github.com/mitchelloharawild/mitchelloharawild.github.io/actions/runs/42",
+  "added": ["ggtime"],
+  "removed": ["oldpkg"],
+  "sites": {
+    "mitchelloharawild/distributional": {"name": "distributional", "url": "https://pkg.mitchelloharawild.com/distributional/", "state": "ok", "detail": "HTTP 200"},
+    "mitchelloharawild/ggtime": {"name": "ggtime", "url": "https://pkg.mitchelloharawild.com/ggtime/", "state": "failing", "detail": "HTTP 404"},
+    "mitchelloharawild/vitae": {"name": "vitae", "url": "https://pkg.mitchelloharawild.com/vitae/", "state": "failed-once", "detail": "no answer (timed out)"}
+  },
+  "problems": [
+    {"kind": "not-a-package", "key": "mitchelloharawild/talk", "title": "talk is not an R package", "body": "`talk` has no NAMESPACE."},
+    {"kind": "site-failing", "key": "mitchelloharawild/ggtime", "title": "ggtime: documentation site isn't answering", "body": "The documentation site of **ggtime** didn't answer 200 in two runs in a row."}
+  ],
+  "proposal": {
+    "new": [
+      {"key": "grafts", "repo": "mitchelloharawild/grafts",
+       "card": {"name": "grafts", "title": "Graft *Things* <script>alert(1)</script> @someone", "version": "0.0.1",
+                "href": "https://pkg.mitchelloharawild.com/grafts/", "categories": [], "image": "logos/grafts.png"},
+       "lint": ["No `BugReports` [x](javascript:alert(1))"], "categories_warning": true,
+       "docs_check": {"ok": true, "detail": "HTTP 200"},
+       "logo_url": "https://raw.githubusercontent.com/mitchelloharawild/grafts/main/man/figures/logo.png"}
+    ],
+    "moves": [
+      {"old_key": "hextile", "new_key": "hextiles", "old_repo": "mitchelloharawild/hextile", "new_repo": "mitchelloharawild/hextiles",
+       "old_url": "https://pkg.mitchelloharawild.com/hextile/", "new_url": "https://pkg.mitchelloharawild.com/hextiles/",
+       "redirect": {"hextile": "/hextiles/"}}
+    ]
+  },
+  "lint": {"ggtime": ["DESCRIPTION URL doesn't include the package's site"], "fable.tscount": ["URL uses http://"]},
+  "notes": ["Read 3 repos with GraphQL."],
+  "missing": [{"package": "fasster", "universe": "tidyverts"}]
+}

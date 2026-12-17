@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "hub_commit": "0000000000000000000000000000000000000000",
+  "date": "2026-12-16T04:41:00Z",
+  "run_url": "https://github.com/mitchelloharawild/mitchelloharawild.github.io/actions/runs/1",
+  "repos": {
+    "mitchelloharawild/distributional": {
+      "full_name": "mitchelloharawild/distributional", "kind": "package",
+      "package": {"logo": {"path": "man/figures/logo.svg", "oid": "aaa111", "ext": "svg", "size": 4000}}
+    }
+  },
+  "cran": {
+    "distributional": {"status": "release", "version": "0.5.0", "date": "2026-10-01", "archived_date": null}
+  },
+  "sites": {
+    "mitchelloharawild/distributional": {"state": "ok", "url": "https://pkg.mitchelloharawild.com/distributional/"},
+    "mitchelloharawild/oldname": {"state": "failed-once", "url": "https://pkg.mitchelloharawild.com/oldname/"}
+  },
+  "listing": [
+    {"name": "distributional", "repo": "mitchelloharawild/distributional"},
+    {"name": "ggtime", "repo": "mitchelloharawild/oldname"}
+  ]
+}
