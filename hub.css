@@ -13,7 +13,7 @@
 #quarto-header .nav-link[href="https://mitchelloharawild.com/open-source.html"] .menu-text { border-bottom-color: var(--nectar); }
 
 /* Page frame: the content lines up with the text in the panel */
-#quarto-content { display: block; margin: 0 16px; padding: 0; }
+#quarto-content { display: block; margin: 0; padding: 0; }
 #quarto-content main.content { margin-top: 0; }
 #quarto-document-content { box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter) 32px; }
 
