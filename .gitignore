@@ -6,6 +6,7 @@ _dev/
 /_build/
 /logos/
 /hub.json
+/latest.json
 /robots.txt
 /outcome.json
 /_site/

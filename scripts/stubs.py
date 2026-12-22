@@ -24,7 +24,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hubconfig import ConfigError, load_config  # noqa: E402
 
 RESERVED = {"index.html", "404.html", "logos", "site_libs", "listings.json",
-            "sitemap.xml", "robots.txt", "hub.json", "CNAME", "search.json"}
+            "sitemap.xml", "robots.txt", "hub.json", "latest.json", "CNAME",
+            "search.json"}
 
 
 class StubError(Exception):

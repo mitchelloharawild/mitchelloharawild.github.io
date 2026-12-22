@@ -14,7 +14,9 @@ A daily GitHub Actions run (`.github/workflows/build.yml`):
    r-universe. It writes `_data/packages.yml` and `logos/`. Only repos pushed
    to since the last deploy are re-read; the state is kept in the live
    `/hub.json`.
-2. `scripts/check.py` checks every package's site and lints its metadata.
+2. `scripts/check.py` checks every package's site and lints its metadata. It
+   also writes `latest.json`, the newest CRAN releases, which the home page of
+   mitchelloharawild.com reads.
    If nothing changed, the run stops here.
 3. `quarto render` builds the site, `scripts/stubs.py` writes redirect
    stubs, and the result is deployed to GitHub Pages.

@@ -10,6 +10,8 @@ writes, in --out-dir:
 
 - `hub.json`: the collected state plus `sites`, the hub's commit, the date
   and the run URL (served at /hub.json, read back by the next run);
+- `latest.json`: the newest CRAN releases in the listing, read by the home
+  page of mitchelloharawild.com (not written when there are none);
 - `robots.txt`: the hub's sitemap and each listed package site's
   `sitemap.xml` that answers 200;
 - `outcome.json`: what report.py and the workflow need (`changed`,
@@ -39,7 +41,7 @@ import time
 import traceback
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -49,6 +51,7 @@ USER_AGENT = "pkg-hub-check/1 (+https://pkg.mitchelloharawild.com/)"
 TIMEOUT = 20
 TRIES = 3
 DEFAULT_SITE_URL = "https://pkg.mitchelloharawild.com"
+LATEST_MAX = 6
 
 
 # --------------------------------------------------------------------------
@@ -175,6 +178,33 @@ def site_problems(sites: dict, run_url: str | None) -> list:
                          "title": f"{name}: documentation site isn't answering",
                          "body": body})
     return problems
+
+
+# --------------------------------------------------------------------------
+# latest.json
+
+
+def latest_items(listing: list) -> list[dict]:
+    """The newest CRAN releases, newest first. One malformed item makes the
+    main site ignore the whole file, so those are left out."""
+    items = []
+    for item in listing:
+        name, title, cran, released, href = (
+            item.get(k) for k in ("name", "title", "cran", "cran-date", "href"))
+        if not cran or not released:
+            continue
+        try:
+            valid = (all(isinstance(v, str) and v.strip() for v in (name, title, cran, href))
+                     and date.fromisoformat(released).isoformat() == released
+                     and href.startswith("https://"))
+        except (TypeError, ValueError):
+            valid = False
+        if not valid:
+            print(f"latest.json: left out {name}: malformed fields", file=sys.stderr)
+            continue
+        items.append({"title": f"{name} {cran}", "subtitle": f"R package: {title}",
+                      "date": released, "href": href})
+    return sorted(items, key=lambda i: i["date"], reverse=True)[:LATEST_MAX]
 
 
 # --------------------------------------------------------------------------
@@ -458,6 +488,11 @@ def main(argv=None) -> int:
         return fatal("check.py failed:\n" + traceback.format_exc())
 
     write_json(out / "hub.json", hub)
+    latest = latest_items(hub.get("listing") or [])
+    if latest:
+        write_json(out / "latest.json", {"version": 1, "items": latest})
+    else:
+        (out / "latest.json").unlink(missing_ok=True)
     (out / "robots.txt").write_text(robots, encoding="utf-8")
     write_json(out / "outcome.json", outcome)
     set_output(outcome["changed"])

@@ -183,6 +183,33 @@ class TestRobots(unittest.TestCase):
         self.assertEqual(check.package_sitemaps(self.listing, {}, False, None, fake), [])
 
 
+class TestLatest(unittest.TestCase):
+    @staticmethod
+    def package(name, released, **fields):
+        return {"name": name, "title": f"Tools & 'things' for {name}", "version": "1.0.0.9000",
+                "cran": "1.0.0", "cran-date": released, "href": f"https://pkg.example/{name}/", **fields}
+
+    def test_items(self):
+        items = check.latest_items([
+            self.package("old", "2025-01-15"), self.package("new", "2026-12-07"),
+            {"name": "dev", "title": "Not on CRAN", "version": "0.1.0", "href": "https://pkg.example/dev/"}])
+        self.assertEqual([i["title"] for i in items], ["new 1.0.0", "old 1.0.0"])
+        self.assertEqual(items[0], {"title": "new 1.0.0", "subtitle": "R package: Tools & 'things' for new",
+                                    "date": "2026-12-07", "href": "https://pkg.example/new/"})
+
+    def test_newest_six(self):
+        items = check.latest_items([self.package(f"p{m}", f"2026-{m:02}-01") for m in range(1, 10)])
+        self.assertEqual([i["date"][5:7] for i in items], ["09", "08", "07", "06", "05", "04"])
+
+    def test_malformed_left_out(self):
+        bad = [self.package("a", "2026-1-2"), self.package("b", "20260102"), self.package("c", 2026),
+               self.package("d", "2026-01-02", title=""), self.package("e", "2026-01-02", href=None),
+               self.package("f", "2026-01-02", href="http://pkg.example/f/")]
+        with mock.patch("sys.stderr"):
+            items = check.latest_items(bad + [self.package("ok", "2026-01-01")])
+        self.assertEqual([i["title"] for i in items], ["ok 1.0.0"])
+
+
 class TestAssemble(unittest.TestCase):
     def setUp(self):
         self.cfg = load_config(ROOT / "_quarto.yml")
@@ -300,6 +327,9 @@ class TestMain(unittest.TestCase):
         out = json.loads((self.tmp / "outcome.json").read_text())
         self.assertEqual(hub["hub_commit"], "f" * 40)
         self.assertTrue(out["changed"])
+        for item in json.loads((self.tmp / "latest.json").read_text())["items"]:
+            self.assertTrue(all(isinstance(item[k], str) and item[k]
+                                for k in ("title", "subtitle", "date", "href")))
         self.assertTrue((self.tmp / "robots.txt").read_text().startswith("User-agent: *"))
         self.assertEqual((self.tmp / "gh_out").read_text(), "changed=true\n")
 

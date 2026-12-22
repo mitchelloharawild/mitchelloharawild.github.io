@@ -6,6 +6,7 @@ project:
   resources:
     - /CNAME
     - /hub.json         # state for the next run (scripts/check.py)
+    - /latest.json      # newest releases, for the main site's home page (scripts/check.py)
     - /logos/           # package logos (scripts/collect.py)
     - /robots.txt       # scripts/check.py
 
