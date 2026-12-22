@@ -25,7 +25,7 @@ from hubconfig import ConfigError, load_config  # noqa: E402
 
 RESERVED = {"index.html", "404.html", "logos", "site_libs", "listings.json",
             "sitemap.xml", "robots.txt", "hub.json", "latest.json", "CNAME",
-            "search.json"}
+            "search.json", "theme"}
 
 
 class StubError(Exception):

@@ -69,7 +69,7 @@ class StubTests(unittest.TestCase):
         self.assertFalse((self.site / "other").exists(), "nothing is written when one stub fails")
 
     def test_refuses_reserved_names(self):
-        for name in ("logos", "site_libs", "hub.json", "latest.json", ".."):
+        for name in ("logos", "site_libs", "hub.json", "latest.json", "theme", ".."):
             with self.subTest(name=name):
                 with self.assertRaises(stubs.StubError):
                     stubs.write_stubs({name: "/x/"}, self.site, "https://pkg.example.com", "")
