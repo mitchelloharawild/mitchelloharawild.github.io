@@ -1,0 +1,78 @@
+/* This hub's colours and images, and its listing; the shared look is in theme/site.css */
+:root {
+  --panel: #0f5e57;
+  --accent: #0f5e57;
+  --rond: 0;
+  --corner: 2px;
+}
+#title-block-header:has(.quarto-title-banner)::before { background-image: url("theme/art/panel-open-source.svg"); }
+.footer::before { background-image: url("theme/art/soil-open-source.svg"); }
+/* The 404 title is long enough to cross the artwork */
+.not-found #title-block-header::before { opacity: .3; }
+/* Quarto only marks links to its own pages as active */
+#quarto-header .nav-link[href="https://mitchelloharawild.com/open-source.html"] .menu-text { border-bottom-color: var(--nectar); }
+
+/* Page frame: the content lines up with the text in the panel */
+#quarto-content { display: block; margin: 0 16px; padding: 0; }
+#quarto-content main.content { margin-top: 0; }
+#quarto-document-content { box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter) 32px; }
+
+/* Filter box */
+.hub-filter { display: flex; align-items: center; gap: 10px; width: 400px; max-width: 100%; height: 48px; margin: 0 0 16px; padding: 0 14px; background: #fff; border: 1px solid #8a8b86; border-radius: var(--corner); color: var(--mute); }
+.hub-filter[hidden] { display: none; }
+.hub-filter:focus-within { outline: 3px solid var(--nectar); outline-offset: 3px; }
+.hub-filter input { flex: 1; min-width: 0; border: 0; background: none; color: var(--ink); font: inherit; }
+.hub-filter input:focus-visible { outline: none; }
+.hub-filter input::placeholder { color: var(--mute); }
+
+/* Section links */
+.hub-sections { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 16px; font-weight: 650; }
+.hub-sections a[hidden] { display: none; }
+.hub-none { margin: 40px 0 0; color: var(--mute); }
+.hub-none:empty { display: none; }
+
+/* A section: heading column beside a grid of cards */
+.hub-section { display: flex; flex-wrap: wrap; gap: 24px 28px; align-items: flex-start; margin-top: 44px; padding-top: 22px; border-top: 3px solid var(--ink); }
+.hub-section[hidden] { display: none; }
+/* Drop Quarto's anchor spacer, which would take a place in the flex row */
+.hub-section:target::before { content: none; }
+.hub-section-head { flex: 1 1 220px; max-width: 250px; }
+.hub-section-meta { display: flex; align-items: center; gap: 10px; }
+.hub-hex { width: 14px; height: 16px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.hub-count { color: var(--mute); font-size: 15px; font-weight: 650; }
+.hub-section-name { margin: 6px 0 0; padding: 0; font-size: 28px; }
+.hub-section-blurb { margin: 10px 0 0; color: var(--mute); font-size: 16px; line-height: 1.4; }
+.hub-grid { flex: 999 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 20px; }
+
+/* A card */
+.pkg { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 20px 20px 8px; background: #fff; border: 1px solid var(--line); border-radius: var(--corner); }
+.pkg:hover { border-color: var(--accent); }
+.pkg[hidden] { display: none; }
+.pkg p { margin: 0; }
+.pkg-head { display: flex; gap: 16px; align-items: flex-start; }
+.pkg-logo { flex: none; width: 52px; height: 60px; object-fit: contain; }
+.pkg-hexlogo { display: flex; align-items: center; justify-content: center; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); color: #fff; font-size: 20px; font-weight: 750; }
+.pkg-headtext { flex: 1; min-width: 0; }
+.pkg-nameline { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.pkg-name { flex: 1 1 auto; opacity: 1; min-width: 0; margin: 0; font-size: 24px; font-weight: 750; line-height: 1.1; overflow-wrap: anywhere; }
+.pkg-name a { color: inherit; font-weight: inherit; text-decoration: none; }
+.pkg-name a:hover { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
+.pkg-badges { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--mono); font-size: 13px; font-weight: 500; }
+.badge-pkg { padding: 1px 6px; background: #ecece6; border-radius: var(--corner); color: var(--ink); line-height: 1.4; white-space: nowrap; }
+.badge-experimental { background: #fdecc8; color: #7a3e06; }
+.pkg .pkg-title { margin-top: 5px; font-size: 16px; line-height: 1.35; }
+.pkg-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; color: var(--mute); font-size: 15px; line-height: 1.45; }
+/* Show the whole description while a link in it has keyboard focus */
+.pkg-desc:has(a:focus-visible) { -webkit-line-clamp: none; line-clamp: none; overflow: visible; }
+.pkg-links { display: flex; align-items: center; gap: 2px; margin-top: auto; padding-top: 4px; border-top: 1px solid var(--line); }
+.pkg-ic { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: var(--corner); color: var(--mute); }
+.pkg-ic:first-child { margin-left: -11px; }
+.pkg-ic:hover { background: #ecece6; color: var(--accent); }
+.pkg-ic:focus-visible { outline-offset: -3px; }
+.pkg-version { margin-left: auto; color: var(--accent); font-family: var(--mono); font-size: 14px; font-weight: 500; white-space: nowrap; }
+.pkg-version-none { color: var(--mute); }
+
+/* Narrow screens: the section heading goes above its cards */
+@media (max-width: 900px) {
+  .hub-section-head { flex-basis: 100%; max-width: none; }
+}

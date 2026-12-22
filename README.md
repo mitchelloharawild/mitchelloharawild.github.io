@@ -39,6 +39,12 @@ Everything is under `hub:` in `_quarto.yml`:
 To list a new package, merge the hub's pull request. Then give the new entry
 a `group`; until it has one, the package appears under "Other".
 
+## Theme
+
+`theme/` is a copy of the same folder in the mitchelloharawild.com repo; don't
+edit it here. This hub's own colours, images and listing styles are in
+`hub.css`.
+
 ## Local runs
 
 ```sh

@@ -22,6 +22,7 @@
 #   hidden from screen readers (the name follows it).
 # - Logos are 52x60 in a fixed box, so cards don't move as they load.
 
+title: R packages
 pagetitle: R packages
 listing:
   id: hub-listing
@@ -33,17 +34,11 @@ include-after-body: _includes/listing-filter.html
 ---
 
 ```{=html}
-<div class="hub-head">
-<div class="hub-intro">
-<span hidden></span><!-- so Quarto doesn't move the h1 into its own title block -->
-<h1 class="hub-title">R packages</h1>
-</div>
 <label class="hub-filter" id="hub-filter" hidden>
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
 <span class="visually-hidden">Filter packages by name, title, description or category</span>
 <input type="search" id="hub-filter-input" placeholder="Filter packages" autocomplete="off" spellcheck="false">
 </label>
-</div>
 ```
 
 ::: {#hub-listing}
