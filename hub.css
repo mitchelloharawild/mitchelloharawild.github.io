@@ -1,12 +1,13 @@
-/* This hub's colours and images, and its listing; the shared look is in theme/site.css */
+/* This hub's colours and images, and its listing; the shared look is
+   in theme/ on mitchelloharawild.com */
 :root {
   --panel: #0f5e57;
   --accent: #0f5e57;
   --rond: 0;
   --corner: 2px;
 }
-#title-block-header:has(.quarto-title-banner)::before { background-image: url("theme/art/panel-open-source.svg"); }
-.footer::before { background-image: url("theme/art/soil-open-source.svg"); }
+#title-block-header:has(.quarto-title-banner)::before { background-image: url("https://mitchelloharawild.com/theme/art/panel-open-source.svg"); }
+.footer::before { background-image: url("https://mitchelloharawild.com/theme/art/soil-open-source.svg"); }
 /* The 404 title is long enough to cross the artwork */
 .not-found #title-block-header::before { opacity: .3; }
 /* Quarto only marks links to its own pages as active */

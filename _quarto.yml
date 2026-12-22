@@ -9,8 +9,6 @@ project:
     - /latest.json      # newest releases, for the main site's home page (scripts/check.py)
     - /logos/           # package logos (scripts/collect.py)
     - /robots.txt       # scripts/check.py
-    - /theme/art/
-    - /theme/fonts/
 
 execute:
   enabled: false        # the hub's pages have no code
@@ -58,7 +56,8 @@ format:
   html:
     theme: default            # cosmo would load a font from Google
     css:
-      - theme/site.css        # shared with the main site: copy, don't edit
+      - https://mitchelloharawild.com/theme/nav.css    # shared by every hub
+      - https://mitchelloharawild.com/theme/site.css
       - hub.css
     title-block-banner: true
     page-layout: full

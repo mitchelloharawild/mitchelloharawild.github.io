@@ -41,9 +41,9 @@ a `group`; until it has one, the package appears under "Other".
 
 ## Theme
 
-`theme/` is a copy of the same folder in the mitchelloharawild.com repo; don't
-edit it here. This hub's own colours, images and listing styles are in
-`hub.css`.
+The fonts, navbar, footer and page styles are loaded from
+<https://mitchelloharawild.com/theme/>; change them in the mitchelloharawild.com
+repo. This hub's own colours, images and listing styles are in `hub.css`.
 
 ## Local runs
 
