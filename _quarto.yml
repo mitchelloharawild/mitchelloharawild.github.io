@@ -28,8 +28,8 @@ website:
     right:
       - text: Blog
         href: https://mitchelloharawild.com/blog.html
-      - text: Open source
-        href: https://mitchelloharawild.com/open-source.html
+      - text: R packages
+        href: index.qmd    # not the absolute URL: Quarto marks only local links as current
       - text: Slides
         href: https://slides.mitchelloharawild.com
       - text: Papers
